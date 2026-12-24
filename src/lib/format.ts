@@ -1,6 +1,6 @@
 const arabicNumber = new Intl.NumberFormat('ar-EG');
 
-/** 10248385 → ١٠٬٢٤٨٬٣٨٥ */
+
 export function num(value: number | string | null | undefined): string {
   if (value === null || value === undefined) return '—';
   const n = typeof value === 'string' ? Number(value) : value;
@@ -19,7 +19,7 @@ export function photoUrl(filename: string | null | undefined): string {
   return filename ? `/img/${filename}` : '/img/placeholder.svg';
 }
 
-/** 1 → ٠١ */
+
 export function arabicIndex(n: number): string {
   return n.toLocaleString('ar-EG', { minimumIntegerDigits: 2, useGrouping: false });
 }
