@@ -1,0 +1,4528 @@
+{
+ "meta": {
+  "population_source": "CAPMAS estimate of 1 July 2023, via citypopulation.de",
+  "area_source": "citypopulation.de (CAPMAS areas)",
+  "content_source": "https://yousef63044.github.io/egypt-tower/",
+  "photo_source": "Wikimedia Commons — per-photo credit stored in the photos table"
+ },
+ "regions": [
+  {
+   "slug": "greater-cairo",
+   "name_ar": "القاهرة الكبرى",
+   "name_en": "Greater Cairo",
+   "sort_order": 1,
+   "blurb": "القاهرة والجيزة والقليوبية: أكبر تجمع حضري في أفريقيا والشرق الأوسط، وفيه أهرامات الجيزة وقاهرة المعز."
+  },
+  {
+   "slug": "delta",
+   "name_ar": "الدلتا",
+   "name_en": "The Delta",
+   "sort_order": 2,
+   "blurb": "الوجه البحري بين القاهرة والبحر المتوسط: أرض زراعية كثيفة السكان، وفيها الإسكندرية ورشيد ودمياط."
+  },
+  {
+   "slug": "canal",
+   "name_ar": "مدن القناة",
+   "name_en": "Canal Cities",
+   "sort_order": 3,
+   "blurb": "بورسعيد والإسماعيلية والسويس على قناة السويس، الممر المائي اللي بيربط البحرين المتوسط والأحمر."
+  },
+  {
+   "slug": "sinai",
+   "name_ar": "سيناء",
+   "name_en": "Sinai",
+   "sort_order": 4,
+   "blurb": "الجزء الوحيد من مصر في آسيا: جبال جرانيتية في الجنوب، وساحل متوسطي في الشمال، ودير سانت كاترين في النص."
+  },
+  {
+   "slug": "upper-egypt",
+   "name_ar": "الصعيد",
+   "name_en": "Upper Egypt",
+   "sort_order": 5,
+   "blurb": "الوجه القبلي على طول النيل من بني سويف لأسوان: طيبة وأبيدوس ودندرة وأبو سمبل، أغلب آثار مصر القديمة هنا."
+  },
+  {
+   "slug": "frontier",
+   "name_ar": "المحافظات الحدودية",
+   "name_en": "Frontier Governorates",
+   "sort_order": 6,
+   "blurb": "مطروح والوادي الجديد والبحر الأحمر: مساحات صحراوية وسواحل طويلة، وأقل من عُشر سكان مصر على أغلب مساحتها."
+  }
+ ],
+ "governorates": [
+  {
+   "slug": "cairo",
+   "name_ar": "القاهرة",
+   "name_en": "Cairo",
+   "tagline": "مدينة الألف مئذنة",
+   "region": "greater-cairo",
+   "capital_ar": "القاهرة",
+   "capital_en": "Cairo",
+   "population": 10248385,
+   "population_year": 2023,
+   "area_km2": 3085,
+   "pull_quote": "قاهرة المعز: من أهرامات الجيزة إلى أزقة الحسين.",
+   "story": [
+    "القاهرة أسّسها الفاطميون سنة ٩٦٩ ميلادية باسم «القاهرة المعزية»، لكن الأرض تحتها أقدم من ذلك بكثير: أهرامات الجيزة ومنف وعين شمس كلها داخل حدود القاهرة الكبرى اليوم.",
+    "في المدينة وحدها أكثر من ٩٫٨ مليون نسمة، والتجمع الحضري الأكبر فيها يضم أكثر من ٢٢ مليون نسمة، وهو الأكبر في أفريقيا والشرق الأوسط.",
+    "القاهرة القديمة، المسجّلة في قائمة التراث العالمي لليونسكو سنة ١٩٧٩، فيها مئات المساجد والمدارس والأسبلة المملوكية، ولهذا يسمّيها الناس مدينة الألف مئذنة."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "التأسيس",
+     "value": "٩٦٩ م"
+    },
+    {
+     "kind": "fact",
+     "label": "المحافظة",
+     "value": "القاهرة"
+    },
+    {
+     "kind": "fact",
+     "label": "سكان المدينة",
+     "value": "٩٫٨ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "سكان الكبرى",
+     "value": "أكثر من ٢٢ مليون"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت للزيارة",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "الطيران",
+     "value": "مطار القاهرة الدولي"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "مترو القاهرة هو الأسهل داخل المدينة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "٣ إلى ٤ أيام"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "أهرامات الجيزة وأبو الهول",
+     "kind": "أثر",
+     "description": "آخر عجائب الدنيا السبع القديمة الباقية، وهرم خوفو بُني نحو ٢٥٦٠ قبل الميلاد وظل أطول بناء في العالم آلاف السنين.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "قلعة صلاح الدين",
+     "kind": "قلعة",
+     "description": "بناها صلاح الدين بين ١١٧٦ و١١٨٣ لتحصين المدينة، وعلى قمتها جامع محمد علي باشا الذي اكتمل في القرن التاسع عشر.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "شارع المعز لدين الله",
+     "kind": "موقع",
+     "description": "أطول متحف مفتوح للعمارة الإسلامية في العالم، من باب زويلة إلى باب الفتوح.",
+     "unesco": true,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "خان الخليلي",
+     "kind": "سوق",
+     "description": "سوق يرجع للقرن الرابع عشر، اتبنى في عهد المماليك، وما زال قلب القاهرة الشعبية النابض.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "الجامع الأزهر",
+     "kind": "مسجد",
+     "description": "أُسّس سنة ٩٧٠ مع تأسيس المدينة، وهو أقدم جامعة عاملة في العالم الإسلامي.",
+     "unesco": false,
+     "sort_order": 5
+    },
+    {
+     "name_ar": "المتحف المصري بالتحرير",
+     "kind": "متحف",
+     "description": "أول متحف أثري في الشرق الأوسط، افتُتح سنة ١٩٠٢، وضم آثار توت عنخ آمون لعقود.",
+     "unesco": false,
+     "sort_order": 6
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "٢٥٦٠ ق.م",
+     "description": "بناء هرم خوفو في الجيزة، وظل أطول بناء في العالم آلاف السنين.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "٦٤١ م",
+     "description": "الفتح الإسلامي وبناء مدينة الفسطاط على النيل.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "٩٦٩ م",
+     "description": "الفاطميون يؤسسون القاهرة المعزية.",
+     "sort_order": 3
+    },
+    {
+     "year_label": "١١٧٦ م",
+     "description": "صلاح الدين يبدأ بناء قلعة القاهرة.",
+     "sort_order": 4
+    },
+    {
+     "year_label": "١٩٧٩ م",
+     "description": "القاهرة التاريخية تدخل قائمة التراث العالمي.",
+     "sort_order": 5
+    }
+   ],
+   "photos": [
+    {
+     "filename": "cairo-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "سها القاضي",
+     "credit_license": "CC0",
+     "source_title": "Cairo at night 2025.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_at_night_2025.jpg"
+    },
+    {
+     "filename": "cairo-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "سها القاضي",
+     "credit_license": "CC0",
+     "source_title": "Cairo at night 2025.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_at_night_2025.jpg"
+    },
+    {
+     "filename": "cairo-g1.webp",
+     "kind": "gallery",
+     "caption": "أبو الهول بالجيزة",
+     "credit_name": "Maro tharwat",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Cairo at night ..jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_at_night_..jpg"
+    },
+    {
+     "filename": "cairo-g2.webp",
+     "kind": "gallery",
+     "caption": "جامع محمد علي داخل قلعة صلاح الدين",
+     "credit_name": "Francisco Anzola",
+     "credit_license": "CC BY 2.0",
+     "source_title": "Cairo Skyline (2347103621).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_Skyline_(2347103621).jpg"
+    },
+    {
+     "filename": "cairo-g3.webp",
+     "kind": "gallery",
+     "caption": "شارع المعز لدين الله في القاهرة الإسلامية",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Cairo skyline, Panoramic view, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Panoramic_view,_Egypt.jpg"
+    },
+    {
+     "filename": "cairo-g4.webp",
+     "kind": "gallery",
+     "caption": "صحن الجامع الأزهر",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "The Courtyard of Al-Azhar Mosque, Cairo, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Courtyard_of_Al-Azhar_Mosque,_Cairo,_Egypt.jpg"
+    }
+   ],
+   "featured_order": 1,
+   "sort_order": 1
+  },
+  {
+   "slug": "alexandria",
+   "name_ar": "الإسكندرية",
+   "name_en": "Alexandria",
+   "tagline": "عروس البحر المتوسط",
+   "region": "delta",
+   "capital_ar": "الإسكندرية",
+   "capital_en": "Alexandria",
+   "population": 5546663,
+   "population_year": 2023,
+   "area_km2": 2300,
+   "pull_quote": "أسّسها الإسكندر الأكبر سنة ٣٣١ ق.م، وبقيت بوابة مصر على البحر.",
+   "story": [
+    "الإسكندرية أسّسها الإسكندر الأكبر سنة ٣٣١ قبل الميلاد، وبقت في العصر القديم واحدة من أكبر مدن العالم ومركزًا للعلم والفلسفة والطب.",
+    "فيها كانت مكتبة الإسكندرية القديمة وفنارها، أحد عجائب الدنيا السبع، اللي انهار بعد زلازل القرن الرابع عشر، واتبنت مكانه قلعة قايتباي سنة ١٤٧٧.",
+    "المدينة تمتد نحو ٤٠ كم على ساحل البحر المتوسط، وهي الميناء الأول لمصر وثاني أكبر مدينة فيها، وأكبر مدينة على الساحل المتوسطي."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "التأسيس",
+     "value": "٣٣١ ق.م"
+    },
+    {
+     "kind": "fact",
+     "label": "المحافظة",
+     "value": "الإسكندرية"
+    },
+    {
+     "kind": "fact",
+     "label": "الطول على البحر",
+     "value": "٤٠ كم"
+    },
+    {
+     "kind": "fact",
+     "label": "الترتيب",
+     "value": "ثاني أكبر مدينة"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت للزيارة",
+     "value": "من مايو إلى أكتوبر للبحر، ومن نوفمبر إلى مارس للتنزه"
+    },
+    {
+     "kind": "practical",
+     "label": "الطيران",
+     "value": "مطار برج العرب الدولي"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "الترام والمواصلات البحرية"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "٢ إلى ٣ أيام"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "مكتبة الإسكندرية",
+     "kind": "موقع",
+     "description": "افتُتحت سنة ٢٠٠٢ قرب موقع المكتبة القديمة، والشكل الخارجي أسطوانة مائلة مكسوّة بالجرانيت ونقوش بأربع لغات.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "قلعة قايتباي",
+     "kind": "قلعة",
+     "description": "بناها السلطان المملوكي الأشرف قايتباي بين ١٤٧٧ و١٤٧٩ على أنقاض فنار الإسكندرية، وما زالت على المدخل الشمالي للمدينة.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "الكورنيش",
+     "kind": "ساحل",
+     "description": "ممشى بحري بطول عشرات الكيلومترات، من المندرة شرقًا لالأنفوشي غربًا، وأشهر مكان لغروب الشمس.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "متحف الإسكندرية القومي",
+     "kind": "متحف",
+     "description": "في قصر الحاكم البلغاري القديم، يعرض تاريخ المدينة من الفراعنة للعصر الحديث.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "مقابر كوم الشقافة",
+     "kind": "أثر",
+     "description": "مقابر رومانية من القرن الثاني الميلادي، محفورة في الصخر على ثلاث طبقات، ومزيج نادر بين الفن المصري والروماني.",
+     "unesco": false,
+     "sort_order": 5
+    },
+    {
+     "name_ar": "عمود السواري",
+     "kind": "موقع",
+     "description": "عمود من الجرانيت من القرن الثالث الميلادي، ارتفاعه نحو ٢٧ مترًا، وأطول أثر قديم باقٍ في المدينة.",
+     "unesco": false,
+     "sort_order": 6
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "٣٣١ ق.م",
+     "description": "الإسكندر الأكبر يؤسس المدينة على ساحل البحر المتوسط.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "القرن ٣ ق.م",
+     "description": "فنار الإسكندرية يُبنى ويصبح أحد عجائب الدنيا السبع.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "القرن ٣ ق.م",
+     "description": "المكتبة القديمة تتحول لمركز للعلم في العالم القديم.",
+     "sort_order": 3
+    },
+    {
+     "year_label": "١٤٧٧ م",
+     "description": "قلعة قايتباي تُبنى على أنقاض الفنار.",
+     "sort_order": 4
+    },
+    {
+     "year_label": "٢٠٠٢ م",
+     "description": "افتتاح مكتبة الإسكندرية الجديدة قرب موقع المكتبة القديمة.",
+     "sort_order": 5
+    }
+   ],
+   "photos": [
+    {
+     "filename": "alexandria-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "David Evers from Amsterdam, Netherlands",
+     "credit_license": "CC BY 2.0",
+     "source_title": "Alexandria - Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Alexandria_-_Egypt.jpg"
+    },
+    {
+     "filename": "alexandria-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "لا روسا",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Citadel of Qaitbay 014.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_014.JPG"
+    },
+    {
+     "filename": "alexandria-g1.webp",
+     "kind": "gallery",
+     "caption": "مكتبة الإسكندرية من الخارج",
+     "credit_name": "Hassan Hamdy wahidy",
+     "credit_license": "Public domain",
+     "source_title": "Bibliotheca Alexandrina GLAM EGY 05.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg"
+    },
+    {
+     "filename": "alexandria-g2.webp",
+     "kind": "gallery",
+     "caption": "منظر من قلعة قايتباي شمالًا",
+     "credit_name": "Slyronit",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Looking North from the Citadel of Qaitbay 02.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Looking_North_from_the_Citadel_of_Qaitbay_02.jpg"
+    },
+    {
+     "filename": "alexandria-g3.webp",
+     "kind": "gallery",
+     "caption": "ساحل الإسكندرية",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Egypt, Alexandria on the Mediterranean Sea.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria_on_the_Mediterranean_Sea.jpg"
+    },
+    {
+     "filename": "alexandria-g4.webp",
+     "kind": "gallery",
+     "caption": "المنطقة الأثرية حول قلعة قايتباي",
+     "credit_name": "Slyronit",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "A view of Alexandria from the Citadel of Qaitbay.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_Alexandria_from_the_Citadel_of_Qaitbay.jpg"
+    }
+   ],
+   "featured_order": 3,
+   "sort_order": 2
+  },
+  {
+   "slug": "luxor",
+   "name_ar": "الأقصر",
+   "name_en": "Luxor",
+   "tagline": "مدينة المئة باب",
+   "region": "upper-egypt",
+   "capital_ar": "الأقصر",
+   "capital_en": "Luxor",
+   "population": 1400640,
+   "population_year": 2023,
+   "area_km2": 2960,
+   "pull_quote": "طيبة القديمة: أكبر متحف مفتوح في العالم.",
+   "story": [
+    "الأقصر هي طيبة القديمة، عاصمة مصر في الدولة الحديثة، وأقدم مدينة مأهولة بشكل مستمر في العالم. اسم المدينة بالعربي جاي من كلمة «أقصر» اللي تعني القصور، نسبة لآثارها.",
+    "المدينة مقسومة على ضفتين: الضفة الشرقية فيها معبدا الأقصر والكرنك، والضفة الغربية فيها مقابر الملوك والمعابد الجنائزية، وده اللي يخليها أكبر متحف مفتوح في العالم.",
+    "سجّلتها اليونسكو موقع تراث عالمي سنة ١٩٧٩، وفيها ثلث آثار العالم تقريبًا. عدد سكانها ٢٨٥ ألف نسمة في مساحة ٤٣ كم² فقط."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "الاسم القديم",
+     "value": "طيبة"
+    },
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٢٨٥ ألف (٢٠٢٣)"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٤٣ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "التراث",
+     "value": "اليونسكو ١٩٧٩"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت للزيارة",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "الطيران",
+     "value": "مطار الأقصر الدولي"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "بين الضفتين بالمعدية أو الكوبري، والعربات للسائحين"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "٣ أيام"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "معابد الكرنك",
+     "kind": "معبد",
+     "description": "بدأ البناء فيها من الدولة الوسطى واستمر ٢٠٠٠ سنة. قاعة الأعمدة الكبرى فيها ١٣٤ عمودًا من الحجر الرملي، طولها ١٠٣ أمتار وعرضها ٥٢، وأطول أعمدة فيها يتعدى ٢١ مترًا.",
+     "unesco": true,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "معبد الأقصر",
+     "kind": "معبد",
+     "description": "بناه أمنحتب الثالث نحو ١٤٠٠ قبل الميلاد وأكمله رمسيس الثاني، وفي كل سنة كان موكب «عيد الأوبت» بيمشي من الكرنك للمعبد.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "وادي الملوك",
+     "kind": "طبيعة",
+     "description": "أكثر من ٦٠ مقبرة ملكية من الدولة الحديثة، اتبنت على مدى ٥٠٠ سنة تقريبًا. فيها اكتشف هوارد كارتر مقبرة توت عنخ آمون سنة ١٩٢٢.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "معبد حتشبسوت",
+     "kind": "معبد",
+     "description": "في الدير البحري، بتصميم المهندس سنموت نحو ١٤٧٠ قبل الميلاد، بثلاثة مدرجات حجرية منحوتة في الجبل.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "تمثالا ممنون",
+     "kind": "موقع",
+     "description": "تمثالان لرمسيس الثاني من الأسرة الثامنة عشرة، طول الواحد نحو ١٨ مترًا، كانا واقفين أمام معبده الجنائزي.",
+     "unesco": false,
+     "sort_order": 5
+    },
+    {
+     "name_ar": "معبد المدينة ومتحف الأقصر",
+     "kind": "معبد",
+     "description": "متحف يعرض مجموعات من المقابر والمعابد، ويشرح تطور الفن المصري القديم من الدولة الوسطى للعصر الروماني.",
+     "unesco": false,
+     "sort_order": 6
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "الدولة الوسطى",
+     "description": "بداية بناء معابد الكرنك، واستمرار البناء ٢٠٠٠ سنة.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٤٠٠ ق.م",
+     "description": "معبد الأقصر في عهد أمنحتب الثالث.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٤٧٠ ق.م",
+     "description": "معبد حتشبسوت في الدير البحري.",
+     "sort_order": 3
+    },
+    {
+     "year_label": "١٩٢٢ م",
+     "description": "هوارد كارتر يكتشف مقبرة توت عنخ آمون في وادي الملوك.",
+     "sort_order": 4
+    },
+    {
+     "year_label": "١٩٧٩ م",
+     "description": "طيبة القديمة ومقابرها تدخل قائمة التراث العالمي.",
+     "sort_order": 5
+    }
+   ],
+   "photos": [
+    {
+     "filename": "luxor-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Diego Delso",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Templo funerario de Hatshepsut, Luxor, Egipto, 2022-04-03, DD 13.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg"
+    },
+    {
+     "filename": "luxor-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Temple of Hatshepsut, Deir el-Bahari, Luxor, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut,_Deir_el-Bahari,_Luxor,_Egypt.jpg"
+    },
+    {
+     "filename": "luxor-g1.webp",
+     "kind": "gallery",
+     "caption": "معبد الأقصر بالليل",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Luxor Temple at night, Luxor, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Luxor_Temple_at_night,_Luxor,_Egypt.jpg"
+    },
+    {
+     "filename": "luxor-g2.webp",
+     "kind": "gallery",
+     "caption": "بوابة معبد الأقصر مضاءة",
+     "credit_name": "Mohamed Kamal 84",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Pylon of Luxor Temple at night.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pylon_of_Luxor_Temple_at_night.jpg"
+    },
+    {
+     "filename": "luxor-g3.webp",
+     "kind": "gallery",
+     "caption": "وادي الملوك من فوق",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Thebes, Luxor, Egypt, Valley of the Kings from above.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Valley_of_the_Kings_from_above.jpg"
+    },
+    {
+     "filename": "luxor-g4.webp",
+     "kind": "gallery",
+     "caption": "تمثالا ممنون",
+     "credit_name": "Diego Delso",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Colosos de Memnón, Luxor, Egipto, 2022-04-03, DD 131.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Colosos_de_Memn%C3%B3n,_Luxor,_Egipto,_2022-04-03,_DD_131.jpg"
+    }
+   ],
+   "featured_order": 4,
+   "sort_order": 3
+  },
+  {
+   "slug": "aswan",
+   "name_ar": "أسوان",
+   "name_en": "Aswan",
+   "tagline": "سحر النيل والنوبة",
+   "region": "upper-egypt",
+   "capital_ar": "أسوان",
+   "capital_en": "Aswan",
+   "population": 1656218,
+   "population_year": 2023,
+   "area_km2": 62726,
+   "pull_quote": "أبو سمبل وفيليه، والنوبة، والفلوكة على النيل.",
+   "story": [
+    "أسوان أقصى مدن مصر جنوبًا، وتاريخها المسجّل بيتجاوز ٢٦٠٠ سنة، وبقت في العصور القديمة بوابة مصر التجارية تجاه النوبة والسودان.",
+    "فيها السد العالي اللي اتبنى بين ١٩٦٠ و١٩٧٠ وحجز مياه النيل وخلق بحيرة ناصر، أكبر بحيرة صناعية في العالم بمساحة تقارب ٥٢٥٠ كم².",
+    "معابد النوبة، ومعبد فيلة اللي اتنقل سنة ١٩٧٠ بمساعدة اليونسكو قبل ما تغرقه مياه السد، بقت رمزًا لهندسة إنقاذ الآثار في القرن العشرين."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "المحافظة",
+     "value": "أسوان"
+    },
+    {
+     "kind": "fact",
+     "label": "السد العالي",
+     "value": "١٩٦٠–١٩٧٠"
+    },
+    {
+     "kind": "fact",
+     "label": "بحيرة ناصر",
+     "value": "٥٢٥٠ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "أشهر موقع",
+     "value": "أبو سمبل"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت للزيارة",
+     "value": "من أكتوبر إلى مارس، الشتاء معتدل جدًا"
+    },
+    {
+     "kind": "practical",
+     "label": "الطيران",
+     "value": "مطار أسوان الدولي"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "الفلوكة للجزر، وسيارات لأبو سمبل (٣ ساعات)"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "٢ إلى ٣ أيام"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "أبو سمبل",
+     "kind": "موقع",
+     "description": "معبدان منحوتان في الصخر لرمسيس الثاني وزوجته نفرتاري نحو ١٢٦٤ قبل الميلاد. بين ١٩٦٤ و١٩٦٨ اتنقلوا بالكامل لمنسوب أعلى بمشاركة دولية بعد بناء السد.",
+     "unesco": true,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "معبد فيلة",
+     "kind": "معبد",
+     "description": "معبد الإلهة إيزيس على جزيرة أجيليكا، اتنقل بالكامل سنة ١٩٧٠ لعزبة فيلة بعد ما غرقت مياه السد العالي معظمه.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "جزيرة الفنتين",
+     "kind": "طبيعة",
+     "description": "أقدم استيطان في أسوان، وفيها بقايا معابد وأسواق نوبية وأطلال مدينة قديمة.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "جزيرة النباتات (كتشنر)",
+     "kind": "طبيعة",
+     "description": "جزيرة صغيرة في النيل حوّلها اللورد كتشنر لحديقة نباتية، وفيها أنواع نادرة من النباتات والأشجار.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "القرية النوبية",
+     "kind": "طبيعة",
+     "description": "بيوت ملوّنة ونقوش على الأبواب ولهجة نوبية، وأفضل مكان تعرف منه الثقافة النوبية على أرضها.",
+     "unesco": false,
+     "sort_order": 5
+    },
+    {
+     "name_ar": "السد العالي وبحيرة ناصر",
+     "kind": "بحيرة",
+     "description": "أكبر مشروع هندسي في مصر الحديثة، وبحيرة ناصر من أكبر البحيرات الصناعية في العالم.",
+     "unesco": false,
+     "sort_order": 6
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "الدولة القديمة",
+     "description": "الفنتين تصبح مركز التجارة مع النوبة.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٦٠ م",
+     "description": "بدء بناء السد العالي.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩٦٤ م",
+     "description": "بدء نقل معبدي أبو سمبل إلى منسوب أعلى.",
+     "sort_order": 3
+    },
+    {
+     "year_label": "١٩٧٠ م",
+     "description": "نقل معبد فيلة بالكامل، واكتمال السد العالي.",
+     "sort_order": 4
+    }
+   ],
+   "photos": [
+    {
+     "filename": "aswan-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Diego Delso",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Templo de Ramsés II, Abu Simbel, Egipto, 2022-04-02, DD 03.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg"
+    },
+    {
+     "filename": "aswan-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Güldem Üstün from Istanbul, TURKEY",
+     "credit_license": "CC BY 2.0",
+     "source_title": "Egypt (Aswan) A sunset view of a Mosque and feluccas on the Nile River (25743016964).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Egypt_(Aswan)_A_sunset_view_of_a_Mosque_and_feluccas_on_the_Nile_River_(25743016964).jpg"
+    },
+    {
+     "filename": "aswan-g1.webp",
+     "kind": "gallery",
+     "caption": "معبد أبو سمبل الصغير",
+     "credit_name": "Olaf Tausch",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Kleiner Tempel (Abu Simbel) 02.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kleiner_Tempel_(Abu_Simbel)_02.jpg"
+    },
+    {
+     "filename": "aswan-g2.webp",
+     "kind": "gallery",
+     "caption": "نقوش داخل معبد رمسيس الثاني",
+     "credit_name": "Diego Delso",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Templo de Ramsés II, Abu Simbel, Egipto, 2022-04-02, DD 59-61 HDR.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_59-61_HDR.jpg"
+    },
+    {
+     "filename": "aswan-g3.webp",
+     "kind": "gallery",
+     "caption": "ضريح الآغا خان على ضفة النيل",
+     "credit_name": "Marc Ryckaert (MJJR)",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Aswan Aga Khan Mausoleum R02.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Aswan_Aga_Khan_Mausoleum_R02.jpg"
+    },
+    {
+     "filename": "aswan-g4.webp",
+     "kind": "gallery",
+     "caption": "جزيرة النباتات في النيل",
+     "credit_name": "Marc Ryckaert (MJJR)",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Aswan Kitchener Island R01.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Aswan_Kitchener_Island_R01.jpg"
+    }
+   ],
+   "featured_order": 5,
+   "sort_order": 4
+  },
+  {
+   "slug": "southsinai",
+   "name_ar": "جنوب سيناء",
+   "name_en": "South Sinai",
+   "tagline": "أرض الفيروز",
+   "region": "sinai",
+   "capital_ar": "الطور",
+   "capital_en": "El Tor",
+   "population": 116479,
+   "population_year": 2023,
+   "area_km2": 31272,
+   "pull_quote": "جبل موسى ودير سانت كاترين وشعاب البحر الأحمر.",
+   "story": [
+    "سيناء هي الجزء الوحيد من مصر اللي في قارة آسيا، والجسر البري بين أفريقيا وآسيا. محافظة جنوب سيناء هي النصف الجنوبي من شبه الجزيرة، وعاصمتها الطور على خليج السويس.",
+    "الجزء الجنوبي جبال جرانيتية عالية، وفيها جبل موسى (٢٢٨٥ متر) وجبل كاترين اللي بيوصل ٢٦٢٩ متر، أعلى قمة في مصر. وعلى الساحلين مدن صغيرة عايشة على الغوص والسياحة.",
+    "دير سانت كاترين اتبنى بين ٥٤٨ و٥٦٥ ميلادية، وهو أقدم دير مسيحي مأهول بشكل مستمر في العالم، وسجّلته اليونسكو موقع تراث عالمي سنة ٢٠٠٢. وفي الجنوب كمان رأس محمد، أول محمية بحرية في مصر، وشرم الشيخ ودهب."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "أعلى قمة",
+     "value": "جبل كاترين ٢٦٢٩ م"
+    },
+    {
+     "kind": "fact",
+     "label": "جبل موسى",
+     "value": "٢٢٨٥ م"
+    },
+    {
+     "kind": "fact",
+     "label": "التراث",
+     "value": "اليونسكو ٢٠٠٢"
+    },
+    {
+     "kind": "fact",
+     "label": "أول محمية بحرية",
+     "value": "رأس محمد ١٩٨٣"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت للزيارة",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "الطيران",
+     "value": "مطار شرم الشيخ الدولي"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "طريق شرم الشيخ - الطور - دهب"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "٣ إلى ٥ أيام"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "دير سانت كاترين",
+     "kind": "دير",
+     "description": "أقدم دير مسيحي مأهول في العالم، اتبنى في عهد الإمبراطور جستنيان، وفيه مكتبة مخطوطات وأيقونات نادرة.",
+     "unesco": true,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "جبل موسى",
+     "kind": "طبيعة",
+     "description": "قمة على ارتفاع ٢٢٨٥ متر، والصعود بيبدأ ليلًا للوصول مع شروق الشمس، وأشهر مشهد في سيناء.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "رأس محمد",
+     "kind": "موقع",
+     "description": "أول محمية طبيعية بحرية في مصر، اتعلنت سنة ١٩٨٣، وفيها شعاب مرجانية وسلاحف وأسماك نادرة.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "دهب والبلو هول",
+     "kind": "ساحل",
+     "description": "قرية على خليج العقبة، وفيها البلو هول، أشهر موقع غوص في مصر، ودهب نفسها أهدى من شرم.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "شرم الشيخ",
+     "kind": "موقع",
+     "description": "أكبر منتجع على البحر الأحمر، ومطار دولي، ونقطة انطلاق لرحلات رأس محمد والمدينة.",
+     "unesco": false,
+     "sort_order": 5
+    },
+    {
+     "name_ar": "الكانيون الملوّن",
+     "kind": "طبيعة",
+     "description": "شقّ صخري بين الجبال بألوان طبقات الصخر، من أشهر مسارات المشي في جنوب سيناء.",
+     "unesco": false,
+     "sort_order": 6
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "٥٤٨ م",
+     "description": "بناء دير سانت كاترين في عهد الإمبراطور جستنيان.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٨٣ م",
+     "description": "إعلان رأس محمد أول محمية طبيعية بحرية في مصر.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "٢٠٠٢ م",
+     "description": "دير سانت كاترين يدخل قائمة التراث العالمي.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "sinai-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Sara Nabih",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Sunrise from the summit of Mount Sinai or Gabal Musa.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sunrise_from_the_summit_of_Mount_Sinai_or_Gabal_Musa.jpg"
+    },
+    {
+     "filename": "sinai-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Berthold Werner",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Katharinenkloster Sinai BW 2.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg"
+    },
+    {
+     "filename": "sinai-g1.webp",
+     "kind": "gallery",
+     "caption": "دير سانت كاترين وسط الجبال",
+     "credit_name": "Dr. Ondřej Havelka (cestovatel)",
+     "credit_license": "CC BY 4.0",
+     "source_title": "A full view of Saint Catherine's Monastery.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:A_full_view_of_Saint_Catherine%27s_Monastery.jpg"
+    },
+    {
+     "filename": "sinai-g2.webp",
+     "kind": "gallery",
+     "caption": "شعاب رأس محمد المرجانية",
+     "credit_name": "ssr (talk)",
+     "credit_license": "Public domain",
+     "source_title": "Coral reef in Ras Muhammad nature park.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Coral_reef_in_Ras_Muhammad_nature_park.JPG"
+    },
+    {
+     "filename": "sinai-g3.webp",
+     "kind": "gallery",
+     "caption": "البلو هول في دهب",
+     "credit_name": "Francesco Lo Bello",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Dahab - The blue hole - panoramio.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dahab_-_The_blue_hole_-_panoramio.jpg"
+    },
+    {
+     "filename": "sinai-g4.webp",
+     "kind": "gallery",
+     "caption": "الكانيون بين جبال سيناء",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Sinai, Egypt, Canyon through the mountains.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sinai,_Egypt,_Canyon_through_the_mountains.jpg"
+    }
+   ],
+   "featured_order": 6,
+   "sort_order": 5
+  },
+  {
+   "slug": "fayoum",
+   "name_ar": "الفيوم",
+   "name_en": "Fayoum",
+   "tagline": "واحة الصحراء والمياه",
+   "region": "upper-egypt",
+   "capital_ar": "الفيوم",
+   "capital_en": "Fayoum",
+   "population": 4080645,
+   "population_year": 2023,
+   "area_km2": 6068,
+   "pull_quote": "بحيرة قارون ووادي الحيتان وقرية تونس.",
+   "story": [
+    "الفيوم منخفض طبيعي في الصحراء الغربية، على بعد نحو ١٠٠ كيلومتر جنوب غرب القاهرة، واسمها جاي من القبطية «فيوم» ومعناها البحيرة، نسبة لبحيرة قارون.",
+    "المحافظة مساحتها ٦٠٦٨ كم² وعدد سكانها نحو ٤ ملايين نسمة (تقدير ٢٠٢٣)، وثلاثة أرباعهم في الريف. أغلب الفيوم أراضي زراعية على مياه بحيرة قارون والقنوات.",
+    "وادي الحيتان في الصحراء الغربية للمحافظة اتسجّل موقع تراث عالمي سنة ٢٠٠٥، وفيه مئات الحفريات لحيتان من أقدم أشكال الحيتان، وده اللي يفسر انتقال الحوت من حيوان بري لكائن بحري."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٦٠٦٨ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٤ ملايين (٢٠٢٣)"
+    },
+    {
+     "kind": "fact",
+     "label": "بحيرة قارون",
+     "value": "أقدم بحيرة طبيعية"
+    },
+    {
+     "kind": "fact",
+     "label": "التراث",
+     "value": "اليونسكو ٢٠٠٥"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت للزيارة",
+     "value": "من أكتوبر إلى أبريل، الصيف حار جدًا في الصحراء"
+    },
+    {
+     "kind": "practical",
+     "label": "الطريق",
+     "value": "ساعتين بالسيارة من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "سيارة خاصة أو رحلة منظمة للصحراء"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم أو يومين"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "وادي الحيتان",
+     "kind": "طبيعة",
+     "description": "موقع حفريات عالمي على بعد نحو ١٥٠ كم من القاهرة، فيه هياكل حيتان عمرها ٤٠–٥٠ مليون سنة، وأشهر متحف مفتوح للحفريات في مصر.",
+     "unesco": true,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "بحيرة قارون",
+     "kind": "بحيرة",
+     "description": "أقدم بحيرة طبيعية في مصر، على طرف المنخفض الشمالي، وأشهر مكان لصيد الأسماك ومشاهدة الطيور المهاجرة.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "شلالات وادي الريان",
+     "kind": "طبيعة",
+     "description": "محمية طبيعية فيها بحيرتان وشلالات صغيرة بين الكثبان، من أجمل مناظر الصحراء الغربية.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "قرية تونس",
+     "kind": "طبيعة",
+     "description": "قرية على بحيرة قارون، اشتهرت بصناعة الفخار ومدرسة الخزف اللي أسّستها الفنانة إيفلين بوريه، وفيها بيوت ضيافة صغيرة.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "كارانيس",
+     "kind": "موقع",
+     "description": "مدينة يونانية رومانية قديمة، فيها معبد وبقايا مدينة كاملة، ومكان اكتشاف آلاف البرديات.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "العصر البطلمي",
+     "description": "الفيوم مدينة على طريق القوافل باسم كروكوديلوبوليس.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "٢٠٠٥ م",
+     "description": "وادي الحيتان يدخل قائمة التراث العالمي.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "المحافظة نحو ٤ ملايين نسمة، وثلاثة أرباعهم في الريف.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "fayoum-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Khaledfawzy1",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Elfayoum هضبة وادي الريان.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Elfayoum_%D9%87%D8%B6%D8%A8%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86.jpg"
+    },
+    {
+     "filename": "fayoum-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Clr202 (Christoph Rohner) at de.wikipedia",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Dorudon atrox fossil at Wadi El-Hitan, Egypt, March 2008.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dorudon_atrox_fossil_at_Wadi_El-Hitan,_Egypt,_March_2008.jpg"
+    },
+    {
+     "filename": "fayoum-g1.webp",
+     "kind": "gallery",
+     "caption": "مياه قارون الفيروزية",
+     "credit_name": "Myousry6666",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Happines comes in waves.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Happines_comes_in_waves.jpg"
+    },
+    {
+     "filename": "fayoum-g2.webp",
+     "kind": "gallery",
+     "caption": "قوارب في قرية تونس",
+     "credit_name": "Hatem Moushir",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Tunis village -Fayoum by Hatem Moushir 10.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tunis_village_-Fayoum_by_Hatem_Moushir_10.JPG"
+    },
+    {
+     "filename": "fayoum-g3.webp",
+     "kind": "gallery",
+     "caption": "حفريات وادي الحيتان",
+     "credit_name": "AhmedMosaad",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "The whales fossils at Wadi El-Hitan, Egypt 2017.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_whales_fossils_at_Wadi_El-Hitan,_Egypt_2017.jpg"
+    },
+    {
+     "filename": "fayoum-g4.webp",
+     "kind": "gallery",
+     "caption": "بحيرة وادي الريان بين الكثبان",
+     "credit_name": "Khaledfawzy1",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Elfayoum وادي الريان.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Elfayoum_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 6
+  },
+  {
+   "slug": "giza",
+   "name_ar": "الجيزة",
+   "name_en": "Giza",
+   "tagline": "هضبة الأهرام",
+   "region": "greater-cairo",
+   "capital_ar": "الجيزة",
+   "capital_en": "Giza",
+   "population": 9514540,
+   "population_year": 2023,
+   "area_km2": 13184,
+   "pull_quote": "الجيزة: الهرم الأكبر وأبو الهول وسقارة في محافظة واحدة.",
+   "story": [
+    "الجيزة على الضفة الغربية للنيل، وهي جزء من القاهرة الكبرى ومن أكبر محافظات مصر سكانًا: نحو ٩٫٦ مليون نسمة في إحصاء ٢٠٢٣.",
+    "على هضبتها أهرامات خوفو وخفرع ومنقرع وأبو الهول، وهرم خوفو هو الوحيد الباقي من عجائب الدنيا السبع القديمة.",
+    "وإلى الغرب سقارة ودهشور وأبو صير، أرض أول بناء حجري ضخم في التاريخ."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٩٫٦ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "١٣٬١٨٤ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "مدينة الجيزة"
+    },
+    {
+     "kind": "fact",
+     "label": "أشهر معلم",
+     "value": "الهرم الأكبر"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى مارس"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "مترو القاهرة وطريق الأهرام"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم كامل"
+    },
+    {
+     "kind": "practical",
+     "label": "قريب من",
+     "value": "مطار القاهرة الدولي"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "أهرامات الجيزة",
+     "kind": "أثر",
+     "description": "بُنيت حوالي ٢٥٦٠ قبل الميلاد، والهرم الأكبر ظل أطول بناء في العالم أكثر من ثلاثة آلاف سنة.",
+     "unesco": true,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "أبو الهول",
+     "kind": "أثر",
+     "description": "تمثال منحوت من الصخر الطبيعي بطول ٧٣ مترًا، بيجسّد قوة الملك وحماية المقبرة.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "سقارة",
+     "kind": "موقع",
+     "description": "فيها الهرم المدرّج للملك زوسر من الأسرة الثالثة، أقدم بناء حجري ضخم في العالم.",
+     "unesco": true,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "دهشور",
+     "kind": "موقع",
+     "description": "فيها الهرم المنحني للملك سنفرو، وأول محاولة ناجحة لبناء هرم كامل الشكل.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "أبو صير",
+     "kind": "موقع",
+     "description": "جبانة كبار موظفي الدولة القديمة، ومنها مقبرة أمنحتب بحجارتها المنقوشة.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "٢٦٨٠ ق.م",
+     "description": "هرم زوسر المدرّج في سقارة، أقدم بناء حجري ضخم.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "٢٥٦٠ ق.م",
+     "description": "بناء الهرم الأكبر وأبو الهول في الجيزة.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "القرن ١٩",
+     "description": "بداية تنظيم مسار الزيارة حول هضبة الأهرامات.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "giza-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Ricardo Liberato",
+     "credit_license": "CC BY-SA 2.0",
+     "source_title": "All Gizah Pyramids.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+    },
+    {
+     "filename": "giza-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Ricardo Liberato",
+     "credit_license": "CC BY-SA 2.0",
+     "source_title": "All Gizah Pyramids.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+    },
+    {
+     "filename": "giza-g1.webp",
+     "kind": "gallery",
+     "caption": "منحوتة مؤقتة أمام الأهرامات",
+     "credit_name": "Mona Hassan Abo-Abda",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Giza Pyramids during \"Forever is Now\" exhibition.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Giza_Pyramids_during_%22Forever_is_Now%22_exhibition.jpg"
+    },
+    {
+     "filename": "giza-g2.webp",
+     "kind": "gallery",
+     "caption": "أبو الهول بالجيزة",
+     "credit_name": "Petar Milošević",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Great Sphinx of Giza (أبو الهول).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg"
+    },
+    {
+     "filename": "giza-g3.webp",
+     "kind": "gallery",
+     "caption": "منظر جوي لهضبة الأهرام",
+     "credit_name": "Raimond Spekking",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Giza pyramid complex from air (2928).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Giza_pyramid_complex_from_air_(2928).jpg"
+    }
+   ],
+   "featured_order": 2,
+   "sort_order": 7
+  },
+  {
+   "slug": "qalyubia",
+   "name_ar": "القليوبية",
+   "name_en": "Qalyubia",
+   "tagline": "بوابة الدلتا",
+   "region": "greater-cairo",
+   "capital_ar": "بنها",
+   "capital_en": "Banha",
+   "population": 6137688,
+   "population_year": 2023,
+   "area_km2": 1124,
+   "pull_quote": "القليوبية: قناطر الخير ومدخل الدلتا من ناحية القاهرة.",
+   "story": [
+    "القليوبية محافظة صغيرة المساحة وكثيفة السكان، وعاصمتها بنها، وهي بوابة الدلتا من ناحية القاهرة.",
+    "أشهر معالمها قناطر الخير على فرع رشيد، اللي بناها محمد علي بين ١٨٤٧ و١٨٦١ لتنظيم مياه النيل في الدلتا.",
+    "المحافظة بتزرع الخضروات والفاكهة وبتغذّي سوق القاهرة يوميًا."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٦٫٢ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "١٬١٢٤ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "بنها"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "٣٠ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات الدلتا من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "نصف يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٣٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "قناطر الخير",
+     "kind": "منشأة",
+     "description": "منشأة محمد علي على النيل، وحواليها حدائق وممشى نهري بيستقبل أهل القاهرة في الأعياد.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "تل أتريب",
+     "kind": "أثر",
+     "description": "مدينة أثرية قديمة في بنها، كانت مركز مقاطعة في مصر القديمة وفيها بقايا معابد.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "جامعة بنها",
+     "kind": "مسجد",
+     "description": "من أكبر جامعات الدلتا، وحرمها في بنها.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "شبرا الخيمة",
+     "kind": "موقع",
+     "description": "أكبر تجمع صناعي وسكاني في المحافظة، وملاصقة للقاهرة.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "مدينة القناطر الخيرية",
+     "kind": "منشأة",
+     "description": "بلدة على النيل اتبنت حول القناطر، وفيها كورنيش ومطاعم على النهر.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "القرن ١٩",
+     "description": "محمد علي يبدأ بناء قناطر الخير على فرع رشيد.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٨٦١ م",
+     "description": "اكتمال القناطر وبداية تنظيم ري الدلتا.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩١٣ م",
+     "description": "القليوبية تتحول لمحافظة قائمة بذاتها.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "qalyubia-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Pendodo2002 at English Wikipedia",
+     "credit_license": "Public domain",
+     "source_title": "NileInBenha.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:NileInBenha.jpg"
+    },
+    {
+     "filename": "qalyubia-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Pendodo2002 at English Wikipedia",
+     "credit_license": "Public domain",
+     "source_title": "NileInBenha.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:NileInBenha.jpg"
+    },
+    {
+     "filename": "qalyubia-g1.webp",
+     "kind": "gallery",
+     "caption": "النيل عند القناطر",
+     "credit_name": "Hatem Moushir",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "El Qanater El Khayreya , photo by Hatem Moushir 3.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:El_Qanater_El_Khayreya_,_photo_by_Hatem_Moushir_3.jpg"
+    },
+    {
+     "filename": "qalyubia-g2.webp",
+     "kind": "gallery",
+     "caption": "قناطر الخير على فرع رشيد",
+     "credit_name": "Hatem Moushir",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "El Qanater El Khayreya , photo by Hatem Moushir 31.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:El_Qanater_El_Khayreya_,_photo_by_Hatem_Moushir_31.jpg"
+    },
+    {
+     "filename": "qalyubia-g3.webp",
+     "kind": "gallery",
+     "caption": "برج القناطر من الداخل",
+     "credit_name": "Pendodo2002 at English Wikipedia",
+     "credit_license": "Public domain",
+     "source_title": "Naser mosque.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Naser_mosque.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 8
+  },
+  {
+   "slug": "beheira",
+   "name_ar": "البحيرة",
+   "name_en": "Beheira",
+   "tagline": "رشيد وبحيرات الساحل",
+   "region": "delta",
+   "capital_ar": "دمنهور",
+   "capital_en": "Damanhour",
+   "population": 6878289,
+   "population_year": 2023,
+   "area_km2": 9826,
+   "pull_quote": "البحيرة: أرض الدلتا الغربية، من رشيد على النيل لإدكو على المتوسط.",
+   "story": [
+    "البحيرة من أكبر محافظات الدلتا مساحة، وعاصمتها دمنهور، وبتطل على البحر المتوسط في الشمال.",
+    "فيها رشيد عند مصب فرع رشيد، وهي المدينة اللي اتكشف فيها حجر رشيد سنة ١٧٩٩، وبها فكّ شامبليون رموز الهيروغليفية.",
+    "وبتضم بحيرات إدكو وأبو قير، وأراضٍ زراعية واسعة بتنتج الأرز والقطن."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٦٫٩ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٩٬٨٢٦ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "دمنهور"
+    },
+    {
+     "kind": "fact",
+     "label": "مدينة تاريخية",
+     "value": "رشيد"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات من القاهرة والإسكندرية"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "١٣٠ كم لدمنهور"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "رشيد",
+     "kind": "موقع",
+     "description": "مدينة تاريخية على مصب النيل، فيها بيوت عثمانية وقباب ومآذن، ومتحف رشيد في بيت عربي قديم.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "حجر رشيد",
+     "kind": "موقع",
+     "description": "اكتُشف في رشيد سنة ١٧٩٩، ومعروض في المتحف البريطاني، وكان مفتاح قراءة الكتابة المصرية القديمة.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "بحيرة إدكو",
+     "kind": "بحيرة",
+     "description": "بحيرة ساحلية بين البحر والدلتا، ومحطة مهمة للطيور المهاجرة.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "دمنهور",
+     "kind": "موقع",
+     "description": "عاصمة المحافظة، وفيها بحيرة صناعية ومتحف وحدائق.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "أبو المطامير",
+     "kind": "موقع",
+     "description": "مدينة في غرب المحافظة على طريق الإسكندرية الصحراوي، وحولها مواقع أثرية رومانية.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "١٧٩٩ م",
+     "description": "اكتشاف حجر رشيد في المدينة.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٨٢٢ م",
+     "description": "شامبليون يفك رموز الحجر ويبدأ قراءة الهيروغليفية.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩٦٠ م",
+     "description": "دمنهور تصبح عاصمة المحافظة.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "beheira-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Faris El-Gwely",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Damanhour03.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Damanhour03.jpg"
+    },
+    {
+     "filename": "beheira-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Faris El-Gwely",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Damanhour03.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Damanhour03.jpg"
+    },
+    {
+     "filename": "beheira-g1.webp",
+     "kind": "gallery",
+     "caption": "متحف رشيد",
+     "credit_name": "لا روسا",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Rashid Museum 05.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Rashid_Museum_05.jpg"
+    },
+    {
+     "filename": "beheira-g2.webp",
+     "kind": "gallery",
+     "caption": "بيت عربي قديم في رشيد",
+     "credit_name": "Wael Mostafa",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Rashid For Wiki-24.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Rashid_For_Wiki-24.jpg"
+    },
+    {
+     "filename": "beheira-g3.webp",
+     "kind": "gallery",
+     "caption": "عمارة عثمانية في رشيد",
+     "credit_name": "Blue owl96",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "منزل الأمصيلي65.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%86%D8%B2%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D9%8A%D9%84%D9%8A65.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 9
+  },
+  {
+   "slug": "gharbia",
+   "name_ar": "الغربية",
+   "name_en": "Gharbia",
+   "tagline": "طنطا وقلب الدلتا",
+   "region": "delta",
+   "capital_ar": "طنطا",
+   "capital_en": "Tanta",
+   "population": 5439085,
+   "population_year": 2023,
+   "area_km2": 1942,
+   "pull_quote": "الغربية: طنطا والمسجد الأحمدي، وأرض زراعية في وسط الدلتا.",
+   "story": [
+    "الغربية في قلب الدلتا، وعاصمتها طنطا، وهي من أكثف محافظات مصر سكانًا بالنسبة لمساحتها.",
+    "المسجد الأحمدي في طنطا فيه مقام السيد أحمد البدوي، وبيستقبل ملايين الزوار في المولد كل سنة.",
+    "المحافظة مشهورة بزراعة القطن والأرز، وفيها المحلة الكبرى، عاصمة الغزل والنسيج في مصر."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٥٫٤ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "١٬٩٤٢ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "طنطا"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "٩٤ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات من القاهرة لطنطا"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "نصف يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٩٤ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "المسجد الأحمدي",
+     "kind": "مسجد",
+     "description": "في طنطا، وفيه مقام السيد أحمد البدوي، ومن أكبر مساجد الدلتا.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "المحلة الكبرى",
+     "kind": "موقع",
+     "description": "مركز صناعة الغزل والنسيج في مصر، وفيها شركة مصر للغزل والنسيج.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "قناطر زفتى",
+     "kind": "منشأة",
+     "description": "منشأة على فرع دمياط عند مدينة زفتى، بتنظّم الري في شمال الدلتا.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "كفر الزيات",
+     "kind": "موقع",
+     "description": "مدينة على فرع رشيد، مشهورة بمصانع الزيوت والصابون.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "سمنود",
+     "kind": "موقع",
+     "description": "مدينة على فرع دمياط، وفيها آثار وأسواق قديمة.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "القرن ١٣",
+     "description": "أحمد البدوي يستقر في طنطا، والمدينة تتحول لمزار.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "القرن ٢٠",
+     "description": "المحلة الكبرى تصبح أكبر مركز للغزل والنسيج في مصر.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "المحافظة من أكثف محافظات الدلتا سكانًا.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "gharbia-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Ashashyou",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "El-Sayed el-Badawy Mosque - Tanta - Egypt2.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:El-Sayed_el-Badawy_Mosque_-_Tanta_-_Egypt2.JPG"
+    },
+    {
+     "filename": "gharbia-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Ashashyou",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "El-Sayed el-Badawy Mosque - Tanta - Egypt2.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:El-Sayed_el-Badawy_Mosque_-_Tanta_-_Egypt2.JPG"
+    },
+    {
+     "filename": "gharbia-g1.webp",
+     "kind": "gallery",
+     "caption": "شارع في طنطا من أعلى",
+     "credit_name": "Faris knight",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Tanta-1.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tanta-1.jpg"
+    },
+    {
+     "filename": "gharbia-g2.webp",
+     "kind": "gallery",
+     "caption": "المسجد الأحمدي من الداخل",
+     "credit_name": "Faris knight",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Mosque of Saint Ahamed El-Badawi-7.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mosque_of_Saint_Ahamed_El-Badawi-7.jpg"
+    },
+    {
+     "filename": "gharbia-g3.webp",
+     "kind": "gallery",
+     "caption": "مقام داخل المسجد الأحمدي",
+     "credit_name": "Jonathan A.C. Brown",
+     "credit_license": "CC0",
+     "source_title": "Grave of Ahmad al-Badawi.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Grave_of_Ahmad_al-Badawi.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 10
+  },
+  {
+   "slug": "menoufia",
+   "name_ar": "المنوفية",
+   "name_en": "Menoufia",
+   "tagline": "سلة خضرة الدلتا",
+   "region": "delta",
+   "capital_ar": "شبين الكوم",
+   "capital_en": "Shibin El Kom",
+   "population": 4736945,
+   "population_year": 2023,
+   "area_km2": 2499,
+   "pull_quote": "المنوفية: شبين الكوم وحقول الياسمين في وسط الدلتا.",
+   "story": [
+    "المنوفية في وسط الدلتا، وعاصمتها شبين الكوم، ومعروفة بزراعة الخضروات والياسمين اللي بيتصدّر للعالم.",
+    "فيها جامعة المنوفية، ومدن قديمة زي منوف وأشمون، وأرضها من أخصب أراضي الدلتا."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٤٫٧ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٢٬٤٩٩ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "شبين الكوم"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "٧٠ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات ومواصلات من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "نصف يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٧٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "شبين الكوم",
+     "kind": "موقع",
+     "description": "عاصمة المحافظة، وفيها الجامعة وميدان منوف التذكاري.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "منوف",
+     "kind": "موقع",
+     "description": "مدينة قديمة على فرع رشيد، وكانت مركزًا إداريًا في العصور الوسطى.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "حقول الياسمين",
+     "kind": "موقع",
+     "description": "المنوفية من أكبر مناطق زراعة الياسمين في مصر، والحصاد بيتم يدويًا في الصيف.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "أشمون",
+     "kind": "موقع",
+     "description": "مدينة على النيل، وقريبة من مواقع أثرية من العصر الفرعوني.",
+     "unesco": false,
+     "sort_order": 4
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "العصر الفرعوني",
+     "description": "منوف مدينة على فرع رشيد، ومنها اسم المحافظة.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٧٦ م",
+     "description": "تأسيس جامعة المنوفية.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "من أكبر مناطق زراعة الياسمين في مصر.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "menoufia-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Faris El-Gwely",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Menouf2019-01.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Menouf2019-01.jpg"
+    },
+    {
+     "filename": "menoufia-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Faris El-Gwely",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Menouf2019-01.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Menouf2019-01.jpg"
+    },
+    {
+     "filename": "menoufia-g1.webp",
+     "kind": "gallery",
+     "caption": "حصاد الياسمين بالمنوفية",
+     "credit_name": "AmiraAdel93",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Harvesting Jasmine by Hand.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Harvesting_Jasmine_by_Hand.jpg"
+    },
+    {
+     "filename": "menoufia-g2.webp",
+     "kind": "gallery",
+     "caption": "مزارع في المنوفية",
+     "credit_name": "Hos-sam callejon 777",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "رجل الحصاد.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D8%B1%D8%AC%D9%84_%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%AF.jpg"
+    },
+    {
+     "filename": "menoufia-g3.webp",
+     "kind": "gallery",
+     "caption": "طريق شبين الكوم",
+     "credit_name": "Faris knight",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "مدخل شبين الكوم.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D8%AE%D9%84_%D8%B4%D8%A8%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D9%88%D9%85.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 11
+  },
+  {
+   "slug": "kafrelsheikh",
+   "name_ar": "كفر الشيخ",
+   "name_en": "Kafr El Sheikh",
+   "tagline": "بحيرة البرلس",
+   "region": "delta",
+   "capital_ar": "كفر الشيخ",
+   "capital_en": "Kafr El Sheikh",
+   "population": 3718316,
+   "population_year": 2023,
+   "area_km2": 3467,
+   "pull_quote": "كفر الشيخ: بحيرة البرلس والطيور المهاجرة وأرض الأرز.",
+   "story": [
+    "كفر الشيخ في شمال الدلتا، وبتطل على البحر المتوسط، وفيها بحيرة البرلس، تاني أكبر بحيرة طبيعية في مصر بعد المنزلة.",
+    "المحافظة من أكبر مناطق زراعة الأرز في مصر، والبرلس محطة مهمة للطيور المهاجرة بين أوروبا وأفريقيا."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٣٫٨ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٣٬٤٣٧ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "كفر الشيخ"
+    },
+    {
+     "kind": "fact",
+     "label": "بحيرة",
+     "value": "البرلس"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات ومواصلات من طنطا"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "١٤٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "بحيرة البرلس",
+     "kind": "بحيرة",
+     "description": "بحيرة ساحلية واسعة، مشهورة بالطيور المهاجرة وصيد السمك، وفيها جزر صغيرة.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "مدينة برج البرلس",
+     "kind": "موقع",
+     "description": "بلدة على لسان بري بين البحر والبحيرة، وفيها فنار ومنارة قديمة.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "متحف كفر الشيخ",
+     "kind": "متحف",
+     "description": "متحف إقليمي بيعرض آثار المحافظة من العصور الفرعونية واليونانية.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "سخا",
+     "kind": "موقع",
+     "description": "قرية قديمة قريبة من كفر الشيخ، كانت مدينة أثرية في العصر الفرعوني.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "بلطيم",
+     "kind": "موقع",
+     "description": "مدينة ساحلية على المتوسط، ومصيف شعبي معروف.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "العصور القديمة",
+     "description": "بحيرة البرلس ميناء طبيعي على البحر المتوسط.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٥٧ م",
+     "description": "كفر الشيخ تصبح محافظة مستقلة.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩٨٩ م",
+     "description": "إعلان البرلس محمية طبيعية.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "kafrelsheikh-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Ibrahimmaz",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Burullus Lake-Nature001.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Burullus_Lake-Nature001.jpg"
+    },
+    {
+     "filename": "kafrelsheikh-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Ibrahimmaz",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Burullus Lake-Nature001.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Burullus_Lake-Nature001.jpg"
+    },
+    {
+     "filename": "kafrelsheikh-g1.webp",
+     "kind": "gallery",
+     "caption": "قوارب في بحيرة البرلس",
+     "credit_name": "Myousry6666",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Sunset lovers.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_lovers.jpg"
+    },
+    {
+     "filename": "kafrelsheikh-g2.webp",
+     "kind": "gallery",
+     "caption": "بحيرة البرلس وقت الغروب",
+     "credit_name": "Ibrahimmaz",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Burullus Lake-Nature003.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Burullus_Lake-Nature003.jpg"
+    },
+    {
+     "filename": "kafrelsheikh-g3.webp",
+     "kind": "gallery",
+     "caption": "بوابة جامعة كفر الشيخ",
+     "credit_name": "Faris El-Gwely",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Faculty of Arts-Kafr El-Sheikh University 01.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Faculty_of_Arts-Kafr_El-Sheikh_University_01.JPG"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 12
+  },
+  {
+   "slug": "dakahlia",
+   "name_ar": "الدقهلية",
+   "name_en": "Dakahlia",
+   "tagline": "المنصورة والنيل",
+   "region": "delta",
+   "capital_ar": "المنصورة",
+   "capital_en": "Mansoura",
+   "population": 7050004,
+   "population_year": 2023,
+   "area_km2": 3538,
+   "pull_quote": "المنصورة: مدينة على فرع دمياط، وأرض الدقهلية الخضراء.",
+   "story": [
+    "الدقهلية من أكبر محافظات الدلتا سكانًا، وعاصمتها المنصورة اللي اتسمّت على اسم انتصار المصريين على حملة لويس التاسع سنة ١٢٥٠.",
+    "المدينة على فرع دمياط، وفيها جامعة المنصورة وحدائق على النيل، والمحافظة مشهورة بزراعة القطن والأرز."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٧ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٣٬٥٠٠ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "المنصورة"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "١٢٠ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "١٢٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "كورنيش المنصورة",
+     "kind": "ساحل",
+     "description": "ممشى على فرع دمياط، ومقابله جزيرة الورد، من أشهر أماكن التنزه في الدلتا.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "جامعة المنصورة",
+     "kind": "مسجد",
+     "description": "من أكبر جامعات مصر، وحرمها على ضفة النيل.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "دار ابن لقمان",
+     "kind": "موقع",
+     "description": "البيت اللي اتحبس فيه لويس التاسع ملك فرنسا بعد معركة المنصورة سنة ١٢٥٠.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "ميت غمر",
+     "kind": "موقع",
+     "description": "مدينة صناعية وزراعية في جنوب المحافظة على فرع دمياط.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "تمي الأمديد",
+     "kind": "موقع",
+     "description": "موقع أثري قريب من المنصورة، فيه بقايا مدينة قديمة.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "١٢٥٠ م",
+     "description": "المصريون يهزمون حملة لويس التاسع في المنصورة.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٧٢ م",
+     "description": "تأسيس جامعة المنصورة.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "الدقهلية من أكبر محافظات الدلتا سكانًا.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "dakahlia-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Phevos87",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Sunset in Mansoura.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_in_Mansoura.JPG"
+    },
+    {
+     "filename": "dakahlia-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Phevos87",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Sunset in Mansoura.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_in_Mansoura.JPG"
+    },
+    {
+     "filename": "dakahlia-g1.webp",
+     "kind": "gallery",
+     "caption": "نصب تذكاري بالمنصورة",
+     "credit_name": "Faris knight",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Mansoura-Egypt-2013-(2).JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mansoura-Egypt-2013-(2).JPG"
+    },
+    {
+     "filename": "dakahlia-g2.webp",
+     "kind": "gallery",
+     "caption": "طريق بطرف نخيل بالدقهلية",
+     "credit_name": "3mrlizm",
+     "credit_license": "Public domain",
+     "source_title": "Mansoura University in Dec 2007.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mansoura_University_in_Dec_2007.jpg"
+    },
+    {
+     "filename": "dakahlia-g3.webp",
+     "kind": "gallery",
+     "caption": "متحف الحفريات بجامعة المنصورة",
+     "credit_name": "7fragy",
+     "credit_license": "CC0",
+     "source_title": "Entrance to the Mansoura University Vertebrate Paleontology Center.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Mansoura_University_Vertebrate_Paleontology_Center.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 13
+  },
+  {
+   "slug": "damietta",
+   "name_ar": "دمياط",
+   "name_en": "Damietta",
+   "tagline": "الأثاث ومصب النيل",
+   "region": "delta",
+   "capital_ar": "دمياط",
+   "capital_en": "Damietta",
+   "population": 1618239,
+   "population_year": 2023,
+   "area_km2": 910,
+   "pull_quote": "دمياط: مصب فرع النيل، وورش الأثاث اللي بتصدّر لكل العالم.",
+   "story": [
+    "دمياط على مصب فرع دمياط في البحر المتوسط، وهي من أقدم مدن الدلتا، وكانت ميناءً مهمًا في العصور الوسطى.",
+    "المدينة مشهورة بصناعة الأثاث والمفروشات، وفيها أكبر سوق للأثاث في الشرق الأوسط، وميناء دمياط من أهم موانئ مصر."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "١٫٦ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "١٬٠٢٩ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "دمياط"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "٢٠٠ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من مايو إلى أكتوبر للبحر"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٢٠٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "مصب فرع دمياط",
+     "kind": "ساحل",
+     "description": "آخر نقطة في فرع النيل قبل البحر، ومنطقة بحيرات وشواطئ.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "سوق الأثاث",
+     "kind": "سوق",
+     "description": "دمياط عاصمة صناعة الأثاث في مصر، وفيها ورش ومصانع بتصدّر لأوروبا والخليج.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "بحيرة المنزلة",
+     "kind": "بحيرة",
+     "description": "من أكبر بحيرات مصر، على حدود دمياط، ومشهورة بالأسماك والطيور.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "جامع عمرو بن العاص بدمياط",
+     "kind": "مسجد",
+     "description": "من مساجد المدينة القديمة، وقريب منه أسواق تاريخية.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "رأس البر",
+     "kind": "موقع",
+     "description": "مصيف عند مصب النيل، مشهور باللسان الرملي اللي بيفصل النيل عن البحر.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "القرن ١٣",
+     "description": "دمياط تتصدى لحملة لويس التاسع.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٨٦٩ م",
+     "description": "افتتاح القناة يعيد ترتيب موانئ الدلتا.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "دمياط أكبر مركز لصناعة الأثاث في مصر.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "damietta-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Tutku Çetinel",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Damietta - Egypt - panoramio.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Damietta_-_Egypt_-_panoramio.jpg"
+    },
+    {
+     "filename": "damietta-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Tutku Çetinel",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Damietta - Egypt - panoramio.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Damietta_-_Egypt_-_panoramio.jpg"
+    },
+    {
+     "filename": "damietta-g1.webp",
+     "kind": "gallery",
+     "caption": "بيت بحديقة ونخيل بدمياط",
+     "credit_name": "hesham zaki",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Damietta El-Gadeeda City, Kafr Saad, Damietta Governorate, Egypt - panoramio (1).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Damietta_El-Gadeeda_City,_Kafr_Saad,_Damietta_Governorate,_Egypt_-_panoramio_(1).jpg"
+    },
+    {
+     "filename": "damietta-g2.webp",
+     "kind": "gallery",
+     "caption": "نخيل على الكورنيش",
+     "credit_name": "hesham zaki",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Damietta El-Gadeeda City, Kafr Saad, Damietta Governorate, Egypt - panoramio (4).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Damietta_El-Gadeeda_City,_Kafr_Saad,_Damietta_Governorate,_Egypt_-_panoramio_(4).jpg"
+    },
+    {
+     "filename": "damietta-g3.webp",
+     "kind": "gallery",
+     "caption": "شارع بدمياط بالليل",
+     "credit_name": "hesham zaki",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Damietta El-Gadeeda City, Kafr Saad, Damietta Governorate, Egypt - panoramio (11).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Damietta_El-Gadeeda_City,_Kafr_Saad,_Damietta_Governorate,_Egypt_-_panoramio_(11).jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 14
+  },
+  {
+   "slug": "sharqia",
+   "name_ar": "الشرقية",
+   "name_en": "Sharqia",
+   "tagline": "الزقازيق وبوابة الشرق",
+   "region": "delta",
+   "capital_ar": "الزقازيق",
+   "capital_en": "Zagazig",
+   "population": 7909342,
+   "population_year": 2023,
+   "area_km2": 4911,
+   "pull_quote": "الشرقية: الزقازيق وأرض الدلتا الشرقية على حدود الصحراء.",
+   "story": [
+    "الشرقية تاني أكبر محافظة في الدلتا سكانًا، وعاصمتها الزقازيق، وبتقع بين فرع دمياط والصحراء الشرقية.",
+    "فيها تل بسطة (بر-رعمسيس)، إحدى أكبر المدن الأثرية في مصر، والمتحف اللي بيحكي قصتها."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٧٫٩ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٤٬١٨٠ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "الزقازيق"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "٨٠ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٨٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "تل بسطة",
+     "kind": "أثر",
+     "description": "مدينة أثرية قريبة من الزقازيق، كانت عاصمة في عصر الرعامسة، وفيها معابد وأعمدة.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "متحف تل بسطة",
+     "kind": "متحف",
+     "description": "متحف مفتوح في موقع تل بسطة، بيعرض قطع من المدينة القديمة.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "الزقازيق",
+     "kind": "موقع",
+     "description": "عاصمة المحافظة، وفيها جامعة الزقازيق وأسواق قديمة.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "بلبيس",
+     "kind": "موقع",
+     "description": "مدينة تاريخية على طريق الشام، فيها قلعة ومساجد قديمة.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "صان الحجر (تانيس)",
+     "kind": "موقع",
+     "description": "عاصمة مصر في عصر الأسرتين ٢١ و٢٢، وفيها مقابر ملكية وأبو الهول.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "القرن ١٣ ق.م",
+     "description": "تل بسطة عاصمة في عصر الرعامسة.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٨٨٩ م",
+     "description": "الزقازيق تصبح عاصمة المحافظة.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩٧٤ م",
+     "description": "تأسيس جامعة الزقازيق.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "sharqia-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Ameer Attia",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Zagazig, El-Hariry, Qesm Awal AZ Zagazig, Ash Sharqia Governorate, Egypt - panoramio (1).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Zagazig,_El-Hariry,_Qesm_Awal_AZ_Zagazig,_Ash_Sharqia_Governorate,_Egypt_-_panoramio_(1).jpg"
+    },
+    {
+     "filename": "sharqia-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Ameer Attia",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Zagazig, El-Hariry, Qesm Awal AZ Zagazig, Ash Sharqia Governorate, Egypt - panoramio (1).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Zagazig,_El-Hariry,_Qesm_Awal_AZ_Zagazig,_Ash_Sharqia_Governorate,_Egypt_-_panoramio_(1).jpg"
+    },
+    {
+     "filename": "sharqia-g1.webp",
+     "kind": "gallery",
+     "caption": "مسجد على النيل بالزقازيق",
+     "credit_name": "The original uploader was Miklog at English Wikipedia.",
+     "credit_license": "Public domain",
+     "source_title": "Egypt Zagazig Aug-2007.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Egypt_Zagazig_Aug-2007.jpg"
+    },
+    {
+     "filename": "sharqia-g2.webp",
+     "kind": "gallery",
+     "caption": "استاد الزقازيق",
+     "credit_name": "Original uploader was Miklog at en.wikipedia",
+     "credit_license": "Public domain",
+     "source_title": "Egypt Zagazig Stadium Nov-2006.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Egypt_Zagazig_Stadium_Nov-2006.jpg"
+    },
+    {
+     "filename": "sharqia-g3.webp",
+     "kind": "gallery",
+     "caption": "النيل عند الزقازيق",
+     "credit_name": "Mahmoud Tarek Hefnawy",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Zagazig city.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Zagazig_city.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 15
+  },
+  {
+   "slug": "portsaid",
+   "name_ar": "بورسعيد",
+   "name_en": "Port Said",
+   "tagline": "مدخل القناة",
+   "region": "canal",
+   "capital_ar": "بورسعيد",
+   "capital_en": "Port Said",
+   "population": 791749,
+   "population_year": 2023,
+   "area_km2": 1345,
+   "pull_quote": "بورسعيد: المدينة اللي اتأسست مع حفر قناة السويس سنة ١٨٥٩.",
+   "story": [
+    "بورسعيد اتأسست سنة ١٨٥٩ مع بداية حفر قناة السويس، واتسمّت على اسم الخديوي سعيد، وهي المدخل الشمالي للقناة على البحر المتوسط.",
+    "المدينة مشهورة بمبانيها ذات الشرفات الخشبية والأسقف العالية، وبتمثال ديليسبس اللي اتشال من الميدان سنة ١٩٥٦، وبمتحف بورسعيد القومي."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٧٨٩ ألف"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "١٬٣٤٥ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "التأسيس",
+     "value": "١٨٥٩"
+    },
+    {
+     "kind": "fact",
+     "label": "الميناء",
+     "value": "بورسعيد"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من مايو إلى أكتوبر"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات وميكروباصات من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم إلى يومين"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٢٢٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "قناة السويس",
+     "kind": "موقع",
+     "description": "المدخل الشمالي للقناة، ومشاهدة السفن العابرة من الكورنيش من أشهر حاجات المدينة.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "متحف بورسعيد القومي",
+     "kind": "متحف",
+     "description": "بيحكي تاريخ المدينة والقناة وحرب ١٩٥٦.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "مبنى هيئة قناة السويس",
+     "kind": "منشأة",
+     "description": "من أقدم مباني المدينة، بقبابه وأبراجه على الواجهة البحرية.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "فنار بورسعيد",
+     "kind": "ساحل",
+     "description": "من أقدم فنارات مصر، على المدخل الشمالي للقناة.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "شاطئ بورسعيد",
+     "kind": "ساحل",
+     "description": "شواطئ على المتوسط، ومناطق تنزه على الكورنيش.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "١٨٥٩ م",
+     "description": "تأسيس بورسعيد مع بداية حفر قناة السويس.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٨٦٩ م",
+     "description": "افتتاح القناة، وبورسعيد تصبح ميناء عالمي.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩٥٦ م",
+     "description": "المدينة تتصدى للعدوان الثلاثي.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "portsaid-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Port Said, Egypt, Suez Canal Authority.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Port_Said,_Egypt,_Suez_Canal_Authority.jpg"
+    },
+    {
+     "filename": "portsaid-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Port Said, Egypt, Suez Canal Authority.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Port_Said,_Egypt,_Suez_Canal_Authority.jpg"
+    },
+    {
+     "filename": "portsaid-g1.webp",
+     "kind": "gallery",
+     "caption": "فنار بورسعيد",
+     "credit_name": "Michael Tyler",
+     "credit_license": "CC BY-SA 2.0",
+     "source_title": "Egypt-IMG 0960.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Egypt-IMG_0960.jpg"
+    },
+    {
+     "filename": "portsaid-g2.webp",
+     "kind": "gallery",
+     "caption": "مبنى هيئة قناة السويس",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Port Said, Egypt, Suez Canal Authority (SCA).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Port_Said,_Egypt,_Suez_Canal_Authority_(SCA).jpg"
+    },
+    {
+     "filename": "portsaid-g3.webp",
+     "kind": "gallery",
+     "caption": "سفن في مدخل القناة",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Port Said, Egypt, Suez Canal opening.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Port_Said,_Egypt,_Suez_Canal_opening.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 16
+  },
+  {
+   "slug": "ismailia",
+   "name_ar": "الإسماعيلية",
+   "name_en": "Ismailia",
+   "tagline": "بحيرة التمساح",
+   "region": "canal",
+   "capital_ar": "الإسماعيلية",
+   "capital_en": "Ismailia",
+   "population": 1452743,
+   "population_year": 2023,
+   "area_km2": 5067,
+   "pull_quote": "الإسماعيلية: مدينة على بحيرة التمساح في نص قناة السويس.",
+   "story": [
+    "الإسماعيلية اتأسست سنة ١٨٦٣ على بحيرة التمساح، في منتصف قناة السويس، واتسمّت على اسم الخديوي إسماعيل.",
+    "المدينة معروفة بشوارعها المخططة وحدائقها وقنواتها المائية، وفيها هيئة قناة السويس وجامعة قناة السويس."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "١٫٥ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٥٬٠٦٦ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "التأسيس",
+     "value": "١٨٦٣"
+    },
+    {
+     "kind": "fact",
+     "label": "البحيرة",
+     "value": "التمساح"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات من القاهرة وبورسعيد"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "١٢٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "بحيرة التمساح",
+     "kind": "بحيرة",
+     "description": "بحيرة طبيعية في قلب المدينة، على مسار القناة، وحواليها كورنيش ونوادي.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "متحف الإسماعيلية",
+     "kind": "متحف",
+     "description": "بيضم آثار المنطقة من الفراعنة للعصور الإسلامية.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "حي الشيخ زايد",
+     "kind": "موقع",
+     "description": "من أحياء المدينة الحديثة، وفيه مبانٍ إدارية وحدائق.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "تل البهيرة (ثرمو)",
+     "kind": "أثر",
+     "description": "موقع أثري قريب من الإسماعيلية، فيه بقايا مدينة قديمة.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "طريق القناة",
+     "kind": "موقع",
+     "description": "ممر السفن بين البحيرات المرة وبحيرة التمساح، ومناظر السفن من الشاطئ.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "١٨٦٣ م",
+     "description": "تأسيس الإسماعيلية على بحيرة التمساح.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٨٦٩ م",
+     "description": "افتتاح قناة السويس.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩٧٣ م",
+     "description": "المدينة على خط المواجهة في حرب أكتوبر.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "ismailia-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Mariam elsadek",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "ISMAILIA, NEMRA 6 suez canal small part.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:ISMAILIA,_NEMRA_6_suez_canal_small_part.jpg"
+    },
+    {
+     "filename": "ismailia-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Mariam elsadek",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "ISMAILIA, NEMRA 6 suez canal small part.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:ISMAILIA,_NEMRA_6_suez_canal_small_part.jpg"
+    },
+    {
+     "filename": "ismailia-g1.webp",
+     "kind": "gallery",
+     "caption": "شارع بمسجد في الإسماعيلية",
+     "credit_name": "Daniel Csörföly",
+     "credit_license": "Public domain",
+     "source_title": "IsmailiaEgypt byDanielCsorfoly.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:IsmailiaEgypt_byDanielCsorfoly.JPG"
+    },
+    {
+     "filename": "ismailia-g2.webp",
+     "kind": "gallery",
+     "caption": "قوارب على بحيرة التمساح",
+     "credit_name": "The Egy King",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Ismailia, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ismailia,_Egypt.jpg"
+    },
+    {
+     "filename": "ismailia-g3.webp",
+     "kind": "gallery",
+     "caption": "قناة السويس عند الإسماعيلية",
+     "credit_name": "ישראל פרקר",
+     "credit_license": "CC BY 2.5",
+     "source_title": "90842 ismailia - suez canal PikiWiki Israel.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:90842_ismailia_-_suez_canal_PikiWiki_Israel.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 17
+  },
+  {
+   "slug": "suez",
+   "name_ar": "السويس",
+   "name_en": "Suez",
+   "tagline": "الطرف الجنوبي للقناة",
+   "region": "canal",
+   "capital_ar": "السويس",
+   "capital_en": "Suez",
+   "population": 792551,
+   "population_year": 2023,
+   "area_km2": 9002,
+   "pull_quote": "السويس: المدخل الجنوبي لقناة السويس وخليج السويس.",
+   "story": [
+    "السويس في آخر قناة السويس عند خليج السويس، وهي من أقدم مدن مصر الساحلية، وكانت محطة للحجاج والتجارة قبل حفر القناة.",
+    "المدينة اتعرضت للتدمير في حرب ١٩٦٧ و١٩٧٣ واتعاد بناؤها، وفيها ميناء الأدبية ومنطقة صناعية كبيرة."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٨٤٣ ألف"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٩٬٠٠٢ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "الميناء",
+     "value": "الأدبية"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "١٤٠ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات وميكروباصات من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "١٤٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "كوبري السويس",
+     "kind": "منشأة",
+     "description": "كوبري معلّق فوق قناة السويس، من أطول كباري مصر، وبيربط السويس بسيناء.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "خليج السويس",
+     "kind": "ساحل",
+     "description": "شواطئ ومناظر جبلية على الخليج، ومناطق تنزه على الكورنيش.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "ميناء الأدبية",
+     "kind": "منشأة",
+     "description": "من أهم موانئ مصر على البحر الأحمر، وفي المنطقة الصناعية حواليه.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "متحف السويس",
+     "kind": "متحف",
+     "description": "بيحكي تاريخ المدينة والقناة.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "عين السخنة",
+     "kind": "موقع",
+     "description": "مصيف على الخليج، وقريب منه ميناء السخنة والمنطقة الاقتصادية.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "القرن ١٥",
+     "description": "السويس محطة للحجاج والتجارة بين البحرين.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٨٦٩ م",
+     "description": "القناة تفتح، والسويس تتحول لمدينة موانئ.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩٧٣ م",
+     "description": "المدينة تتعرض للتدمير وتُعاد بناؤها بعد الحرب.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "suez-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Godot13",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Suez Canal Bridge (2008) 07.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Suez_Canal_Bridge_(2008)_07.jpg"
+    },
+    {
+     "filename": "suez-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Godot13",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Suez Canal Bridge (2008) 07.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Suez_Canal_Bridge_(2008)_07.jpg"
+    },
+    {
+     "filename": "suez-g1.webp",
+     "kind": "gallery",
+     "caption": "أبراج كوبري السويس",
+     "credit_name": "Godot13",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Suez Canal Bridge (2008) 04.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Suez_Canal_Bridge_(2008)_04.jpg"
+    },
+    {
+     "filename": "suez-g2.webp",
+     "kind": "gallery",
+     "caption": "كورنيش قناة السويس",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Suez Canal 2, Suez, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Suez_Canal_2,_Suez,_Egypt.jpg"
+    },
+    {
+     "filename": "suez-g3.webp",
+     "kind": "gallery",
+     "caption": "خليج السويس",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Suez Canal, Suez, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Suez_Canal,_Suez,_Egypt.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 18
+  },
+  {
+   "slug": "northsinai",
+   "name_ar": "شمال سيناء",
+   "name_en": "North Sinai",
+   "tagline": "العريش والبحر",
+   "region": "sinai",
+   "capital_ar": "العريش",
+   "capital_en": "Arish",
+   "population": 508109,
+   "population_year": 2023,
+   "area_km2": 27564,
+   "pull_quote": "شمال سيناء: العريش وبحيرة البردويل وساحل المتوسط.",
+   "story": [
+    "شمال سيناء محافظة ساحلية على البحر المتوسط، عاصمتها العريش، وفيها بحيرة البردويل، من أكبر البحيرات الساحلية في مصر.",
+    "المحافظة أرض بدوية واسعة، والزراعة فيها بتعتمد على مياه الأمطار والآبار، والبحر فيها من أنقى شواطئ مصر."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٤٥٠ ألف"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٢٧٬٥٧٤ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "العريش"
+    },
+    {
+     "kind": "fact",
+     "label": "البحيرة",
+     "value": "البردويل"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من مارس إلى نوفمبر"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "طريق القاهرة - العريش"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم إلى يومين"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٣٤٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "العريش",
+     "kind": "موقع",
+     "description": "عاصمة المحافظة، على ساحل المتوسط، وفيها سوق قديم وشاطئ طويل.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "بحيرة البردويل",
+     "kind": "بحيرة",
+     "description": "بحيرة ساحلية ضحلة بين العريش وبورسعيد، مشهورة بالأسماك والطيور المهاجرة.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "القصرية",
+     "kind": "موقع",
+     "description": "مدينة قديمة على الحدود، وقريبة من مواقع أثرية فرعونية ورومانية.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "الشيخ زويد",
+     "kind": "موقع",
+     "description": "بلدة في شرق المحافظة، على طريق العريش ورفح.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "وادي العريش",
+     "kind": "طبيعة",
+     "description": "أكبر وديان شمال سيناء، وبيتحول لمجرى مياه في الشتاء.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "١٩١٧ م",
+     "description": "العريش تشهد معارك الحرب العالمية الأولى.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٨٢ م",
+     "description": "استكمال استعادة سيناء.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "بحيرة البردويل من أكبر مصادر الأسماك في مصر.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "northsinai-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "demonzak",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Qesm Al Hasnah, North Sinai Governorate, Egypt - panoramio.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Qesm_Al_Hasnah,_North_Sinai_Governorate,_Egypt_-_panoramio.jpg"
+    },
+    {
+     "filename": "northsinai-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "demonzak",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Qesm Al Hasnah, North Sinai Governorate, Egypt - panoramio.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Qesm_Al_Hasnah,_North_Sinai_Governorate,_Egypt_-_panoramio.jpg"
+    },
+    {
+     "filename": "northsinai-g1.webp",
+     "kind": "gallery",
+     "caption": "طريق في واحة القسيمة",
+     "credit_name": "Evdpnl",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Entering the oasis town of Al-Qusayma on the MSR, Sinai, 1983.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Entering_the_oasis_town_of_Al-Qusayma_on_the_MSR,_Sinai,_1983.jpg"
+    },
+    {
+     "filename": "northsinai-g2.webp",
+     "kind": "gallery",
+     "caption": "شارع رئيسي بالعريش",
+     "credit_name": "Evdpnl",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Main street in El Arish with celebratory peace banner, North Sinai, 1983.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Main_street_in_El_Arish_with_celebratory_peace_banner,_North_Sinai,_1983.jpg"
+    },
+    {
+     "filename": "northsinai-g3.webp",
+     "kind": "gallery",
+     "caption": "بحيرة البردويل",
+     "credit_name": "MEDASSET",
+     "credit_license": "CC BY-SA 2.0",
+     "source_title": "2012 Bardawil (Egypt).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:2012_Bardawil_(Egypt).jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 19
+  },
+  {
+   "slug": "benisuef",
+   "name_ar": "بني سويف",
+   "name_en": "Beni Suef",
+   "tagline": "هرم ميدوم",
+   "region": "upper-egypt",
+   "capital_ar": "بني سويف",
+   "capital_en": "Beni Suef",
+   "population": 3592039,
+   "population_year": 2023,
+   "area_km2": 10954,
+   "pull_quote": "بني سويف: هرم ميدوم على حدود الفيوم، والنيل في وسط الصعيد.",
+   "story": [
+    "بني سويف على النيل في شمال الصعيد، وعاصمتها مدينة بني سويف، وهي أصغر محافظات الصعيد مساحة.",
+    "فيها هرم ميدوم للملك حوني، أول هرم كامل الشكل في مصر، وفيها مصانع أسمنت وكبريتات الصوديوم على حدود الصحراء الشرقية."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٣٫٦ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "١٬٣٢٢ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "بني سويف"
+    },
+    {
+     "kind": "fact",
+     "label": "أشهر معلم",
+     "value": "هرم ميدوم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات الصعيد من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "نصف يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "١٢٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "هرم ميدوم",
+     "kind": "أثر",
+     "description": "أول هرم في مصر بمظهر هرمي كامل، وأصله هرم مدرّج اتبنى في عهد الملك حوني.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "جامعة بني سويف",
+     "kind": "مسجد",
+     "description": "من جامعات الصعيد الحديثة، وحرمها على طريق بني سويف.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "كورنيش بني سويف",
+     "kind": "ساحل",
+     "description": "ممشى على النيل، ومناطق زراعية حول المدينة.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "إهناسيا المدينة",
+     "kind": "موقع",
+     "description": "عاصمة مصر في عصر الأسرتين التاسعة والعاشرة، وفيها بقايا أثرية.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "مدينة بني سويف الجديدة",
+     "kind": "موقع",
+     "description": "امتداد عمراني جديد على حدود الصحراء الشرقية، وفيها فروع جامعات.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "الأسرة الثالثة",
+     "description": "بناء هرم ميدوم، أول هرم كامل الشكل في مصر.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "القرن ١٩",
+     "description": "بني سويف تصبح محافظة مستقلة.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "٢٠٠٥ م",
+     "description": "تأسيس جامعة بني سويف.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "benisuef-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Kurohito",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Meidoum03.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Meidoum03.jpg"
+    },
+    {
+     "filename": "benisuef-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Kurohito",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Meidoum03.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Meidoum03.jpg"
+    },
+    {
+     "filename": "benisuef-g1.webp",
+     "kind": "gallery",
+     "caption": "هرم ميدوم من بعيد",
+     "credit_name": "No machine-readable author provided. Peterkoelbl assumed (based on copyright claims).",
+     "credit_license": "CC BY-SA 2.5",
+     "source_title": "Meidum Pyramide.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Meidum_Pyramide.jpg"
+    },
+    {
+     "filename": "benisuef-g2.webp",
+     "kind": "gallery",
+     "caption": "النيل عند بني سويف",
+     "credit_name": "shaimaa ahmed saleh from egypt",
+     "credit_license": "CC BY-SA 2.0",
+     "source_title": "Flickr - shaimaa85 - beni suef.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_shaimaa85_-_beni_suef.jpg"
+    },
+    {
+     "filename": "benisuef-g3.webp",
+     "kind": "gallery",
+     "caption": "حدائق ومبانٍ ببني سويف",
+     "credit_name": "Ahmed Sayed Abdel-Moneim",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Beni-Suef University main bldg.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Beni-Suef_University_main_bldg.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 20
+  },
+  {
+   "slug": "minya",
+   "name_ar": "المنيا",
+   "name_en": "Minya",
+   "tagline": "عروس الصعيد",
+   "region": "upper-egypt",
+   "capital_ar": "المنيا",
+   "capital_en": "Minya",
+   "population": 6337595,
+   "population_year": 2023,
+   "area_km2": 32279,
+   "pull_quote": "المنيا: بني حسن وتل العمارنة ومدينة على النيل في وسط الصعيد.",
+   "story": [
+    "المنيا في وسط الصعيد، وعاصمتها مدينة المنيا، وبتسمّى عروس الصعيد لجمال كورنيشها وحدائقها على النيل.",
+    "المحافظة فيها مواقع أثرية من أهم مواقع مصر: بني حسن بمقابرها المنقوشة، وتل العمارنة عاصمة أخناتون، وتونة الجبل."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٦٫٥ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٣٢٬٢٧٩ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "المنيا"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "٢٤٥ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات الصعيد من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم إلى يومين"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٢٤٥ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "بني حسن",
+     "kind": "موقع",
+     "description": "مقابر حكام المقاطعة في الدولة الوسطى، محفورة في الجبل، وفيها مناظر يومية نادرة من مصر القديمة.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "تل العمارنة",
+     "kind": "أثر",
+     "description": "العاصمة اللي بناها أخناتون سنة ١٣٤٦ ق.م، وفيها بقايا المعابد والمدينة.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "تونة الجبل",
+     "kind": "طبيعة",
+     "description": "جبانة قديمة فيها مقبرة بيتوزيريس، ومقابر الحيوانات المقدسة.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "كورنيش المنيا",
+     "kind": "ساحل",
+     "description": "ممشى على النيل، ومناطق تنزه على الضفة الشرقية.",
+     "unesco": false,
+     "sort_order": 4
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "١٣٤٦ ق.م",
+     "description": "أخناتون يبني تل العمارنة عاصمة جديدة.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "القرن ١٩",
+     "description": "المنيا تصبح عاصمة للمديرية.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "١٩٧٦ م",
+     "description": "تأسيس جامعة المنيا.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "minya-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Marwa elchazly",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "آثار تونا الجبل.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D8%A2%D8%AB%D8%A7%D8%B1_%D8%AA%D9%88%D9%86%D8%A7_%D8%A7%D9%84%D8%AC%D8%A8%D9%84.jpg"
+    },
+    {
+     "filename": "minya-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Marwa elchazly",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "آثار تونا الجبل.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D8%A2%D8%AB%D8%A7%D8%B1_%D8%AA%D9%88%D9%86%D8%A7_%D8%A7%D9%84%D8%AC%D8%A8%D9%84.jpg"
+    },
+    {
+     "filename": "minya-g1.webp",
+     "kind": "gallery",
+     "caption": "طريق مقابر تونة الجبل",
+     "credit_name": "Roland Unger",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "TunaGebelAvenue.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:TunaGebelAvenue.jpg"
+    },
+    {
+     "filename": "minya-g2.webp",
+     "kind": "gallery",
+     "caption": "موقع أثري في المنيا",
+     "credit_name": "Olaf Tausch",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Amarna 01.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Amarna_01.jpg"
+    },
+    {
+     "filename": "minya-g3.webp",
+     "kind": "gallery",
+     "caption": "نقوش على جدار أثري بالمنيا",
+     "credit_name": "Leon petrosyan",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "Amarna 6.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Amarna_6.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 21
+  },
+  {
+   "slug": "asyut",
+   "name_ar": "أسيوط",
+   "name_en": "Asyut",
+   "tagline": "قناطر أسيوط",
+   "region": "upper-egypt",
+   "capital_ar": "أسيوط",
+   "capital_en": "Asyut",
+   "population": 5061934,
+   "population_year": 2023,
+   "area_km2": 13720,
+   "pull_quote": "أسيوط: قناطر على النيل، وجامعة، وأسواق قديمة في وسط الصعيد.",
+   "story": [
+    "أسيوط من أكبر محافظات الصعيد، وعاصمتها مدينة أسيوط، وبتقع في منتصف المسافة بين القاهرة وأسوان.",
+    "فيها قناطر أسيوط على النيل، وفيها جامعة أسيوط، وهي مركز تجاري وتعليمي كبير للصعيد."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٥٫٢ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٢٥٬٩٢٦ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "أسيوط"
+    },
+    {
+     "kind": "fact",
+     "label": "المسافة من القاهرة",
+     "value": "٣٧٥ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات الصعيد من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٣٧٥ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "قناطر أسيوط",
+     "kind": "منشأة",
+     "description": "منشأة على النيل بتنظّم الري في الصعيد، وحواليها ممشى ومناظر للنهر.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "جامعة أسيوط",
+     "kind": "مسجد",
+     "description": "من أقدم جامعات الصعيد، وحرمها في مدينة أسيوط.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "دير العذراء بجبل أسيوط",
+     "kind": "دير",
+     "description": "دير قبطي على الجبل، من مواقع الحج المسيحي في مصر.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "أبو تيج",
+     "kind": "موقع",
+     "description": "مدينة على النيل، وفيها مساجد قديمة وقربها آثار.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "القوصية",
+     "kind": "موقع",
+     "description": "مدينة قديمة في شمال المحافظة، كانت محطة على طريق القوافل.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "الدولة الوسطى",
+     "description": "أسيوط مركز حكم وتجارة في وسط الصعيد.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٠٢ م",
+     "description": "بناء قناطر أسيوط على النيل.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "٢٠١٨ م",
+     "description": "افتتاح قناطر أسيوط الجديدة.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "asyut-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Tour Mana Ali",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "خزان أسيوط - مصر - Assiut Dam - Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Assiut_Dam_-_Egypt.jpg"
+    },
+    {
+     "filename": "asyut-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Tour Mana Ali",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "خزان أسيوط - مصر - Assiut Dam - Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Assiut_Dam_-_Egypt.jpg"
+    },
+    {
+     "filename": "asyut-g1.webp",
+     "kind": "gallery",
+     "caption": "سفينة نيلية عند أسيوط",
+     "credit_name": "Hypatia Foundation",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Nile - Assiut نيل أسيوط - panoramio.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Nile_-_Assiut_%D9%86%D9%8A%D9%84_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_panoramio.jpg"
+    },
+    {
+     "filename": "asyut-g2.webp",
+     "kind": "gallery",
+     "caption": "مدينة الجامعات بالأزهر بأسيوط",
+     "credit_name": "Mohsen9991",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "University City for Boys, Al-Azhar University, Assiut.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:University_City_for_Boys,_Al-Azhar_University,_Assiut.jpg"
+    },
+    {
+     "filename": "asyut-g3.webp",
+     "kind": "gallery",
+     "caption": "النيل عند أسيوط",
+     "credit_name": "Hypatia Foundation",
+     "credit_license": "CC BY 3.0",
+     "source_title": "The Coptic Center السنتر - panoramio.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Coptic_Center_%D8%A7%D9%84%D8%B3%D9%86%D8%AA%D8%B1_-_panoramio.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 22
+  },
+  {
+   "slug": "sohag",
+   "name_ar": "سوهاج",
+   "name_en": "Sohag",
+   "tagline": "معبد أبيدوس",
+   "region": "upper-egypt",
+   "capital_ar": "سوهاج",
+   "capital_en": "Sohag",
+   "population": 5727271,
+   "population_year": 2023,
+   "area_km2": 11218,
+   "pull_quote": "سوهاج: أبيدوس ومعبدها، ومدينة على النيل في جنوب الصعيد.",
+   "story": [
+    "سوهاج على النيل في جنوب الصعيد، وعاصمتها مدينة سوهاج، وهي من أكثر محافظات مصر كثافة سكانية بالنسبة لمساحتها.",
+    "فيها أبيدوس، المدينة المقدسة عند المصريين القدماء، وفيها معبد سيتي الأول ونقوشه الملونة اللي ما زالت زاهية."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٥٫٩ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "١٬٥٤٧ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "سوهاج"
+    },
+    {
+     "kind": "fact",
+     "label": "أشهر معلم",
+     "value": "معبد أبيدوس"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات الصعيد من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٤٦٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "معبد أبيدوس",
+     "kind": "معبد",
+     "description": "معبد سيتي الأول، وفيه قائمة الملوك والنقوش الملونة، ومن أصفى معابد مصر.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "العرابة المدفونة",
+     "kind": "موقع",
+     "description": "مدينة قديمة قريبة من أبيدوس، كانت مركز عبادة أوزيريس.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "دير الشهداء",
+     "kind": "دير",
+     "description": "دير قبطي قديم في جبل سوهاج.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "جامعة سوهاج",
+     "kind": "مسجد",
+     "description": "من جامعات الصعيد، وحرمها الجديد على الضفة الشرقية.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "جهينة",
+     "kind": "موقع",
+     "description": "مدينة قديمة في شمال المحافظة، على النيل.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "الأسرة الأولى",
+     "description": "أبيدوس مدينة مقدسة ومركز عبادة أوزيريس.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "القرن ١٣ ق.م",
+     "description": "معبد سيتي الأول في أبيدوس بنقوشه الملونة.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "٢٠٠٦ م",
+     "description": "تأسيس جامعة سوهاج.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "sohag-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Temple of Seti I, Abydos, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Seti_I,_Abydos,_Egypt.jpg"
+    },
+    {
+     "filename": "sohag-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Temple of Seti I, Abydos, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Seti_I,_Abydos,_Egypt.jpg"
+    },
+    {
+     "filename": "sohag-g1.webp",
+     "kind": "gallery",
+     "caption": "أعمدة معبد أبيدوس من الداخل",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Temple of Seti I, Columns, Abydos, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Seti_I,_Columns,_Abydos,_Egypt.jpg"
+    },
+    {
+     "filename": "sohag-g2.webp",
+     "kind": "gallery",
+     "caption": "نقوش جدارية في أبيدوس",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Temple of Seti I, Hieroglyphs art of Ancient Egypt, Abydos, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Seti_I,_Hieroglyphs_art_of_Ancient_Egypt,_Abydos,_Egypt.jpg"
+    },
+    {
+     "filename": "sohag-g3.webp",
+     "kind": "gallery",
+     "caption": "شارع في سوهاج",
+     "credit_name": "Roland Unger",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "SohagMidanCorniche.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:SohagMidanCorniche.jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 23
+  },
+  {
+   "slug": "qena",
+   "name_ar": "قنا",
+   "name_en": "Qena",
+   "tagline": "معبد دندرة",
+   "region": "upper-egypt",
+   "capital_ar": "قنا",
+   "capital_en": "Qena",
+   "population": 3640916,
+   "population_year": 2023,
+   "area_km2": 8980,
+   "pull_quote": "قنا: دندرة ومعبدها، وبوابة الطريق للبحر الأحمر.",
+   "story": [
+    "قنا على النيل شمال الأقصر، وعاصمتها مدينة قنا، وهي نقطة الانطلاق للبحر الأحمر عبر الطريق الصحراوي.",
+    "فيها معبد دندرة، واحد من أفضل معابد مصر حفظًا، بسقفه المرسوم وأعمدته ذات الوجوه الأربعة."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٣٫٧ مليون"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٩٬٥٦٥ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "قنا"
+    },
+    {
+     "kind": "fact",
+     "label": "أشهر معلم",
+     "value": "معبد دندرة"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من أكتوبر إلى أبريل"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "قطارات الصعيد من القاهرة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يوم"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٦٠٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "معبد دندرة",
+     "kind": "معبد",
+     "description": "معبد الإلهة حتحور، من أكمل معابد مصر، وفيه سقف ملون ونقوش فلكية.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "نجع حمادي",
+     "kind": "موقع",
+     "description": "مدينة على النيل في شمال المحافظة، وفيها مصانع سكر وأسواق.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "قوص",
+     "kind": "موقع",
+     "description": "مدينة تاريخية على النيل، وفيها مسجد العمري وأسواق قديمة.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "دير الأنبا بلامون",
+     "kind": "دير",
+     "description": "دير قبطي قديم في جبل قنا.",
+     "unesco": false,
+     "sort_order": 4
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "العصر البطلمي",
+     "description": "بناء معبد دندرة على أنقاض معابد أقدم.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "القرن ١٩",
+     "description": "قنا تصبح عاصمة للمديرية.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "قنا نقطة انطلاق الطريق للبحر الأحمر.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "qena-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Bernard Gagnon",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Dendera Temple.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dendera_Temple.jpg"
+    },
+    {
+     "filename": "qena-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Bernard Gagnon",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Dendera Temple.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dendera_Temple.jpg"
+    },
+    {
+     "filename": "qena-g1.webp",
+     "kind": "gallery",
+     "caption": "أعمدة معبد دندرة",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Temple of Hathor, Hieroglyphs, Columns, Dendera, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hathor,_Hieroglyphs,_Columns,_Dendera,_Egypt.jpg"
+    },
+    {
+     "filename": "qena-g2.webp",
+     "kind": "gallery",
+     "caption": "تيجان أعمدة دندرة",
+     "credit_name": "ولاء",
+     "credit_license": "Public domain",
+     "source_title": "Dendera Temple معبد دندرة (68).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dendera_Temple_%D9%85%D8%B9%D8%A8%D8%AF_%D8%AF%D9%86%D8%AF%D8%B1%D8%A9_(68).jpg"
+    },
+    {
+     "filename": "qena-g3.webp",
+     "kind": "gallery",
+     "caption": "نقوش على جدار معبد دندرة",
+     "credit_name": "ولاء",
+     "credit_license": "Public domain",
+     "source_title": "Dendera Temple معبد دندرة (212).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dendera_Temple_%D9%85%D8%B9%D8%A8%D8%AF_%D8%AF%D9%86%D8%AF%D8%B1%D8%A9_(212).jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 24
+  },
+  {
+   "slug": "redsea",
+   "name_ar": "البحر الأحمر",
+   "name_en": "Red Sea",
+   "tagline": "الغردقة والشعاب",
+   "region": "frontier",
+   "capital_ar": "الغردقة",
+   "capital_en": "Hurghada",
+   "population": 403077,
+   "population_year": 2023,
+   "area_km2": 120000,
+   "pull_quote": "البحر الأحمر: الغردقة والجونة وشعاب مرجانية من أغنى شعاب العالم.",
+   "story": [
+    "البحر الأحمر أكبر محافظات مصر مساحة، وعاصمتها الغردقة، وبتمتد على ساحل البحر الأحمر من السويس للحدود السودانية.",
+    "المحافظة أكبر مقصد للغوص في مصر، وفيها شعاب مرجانية وجزر ومحميات بحرية زي الجفتون وأبو منقار."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٤١٠ ألف"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "١١٩٬٠٩٩ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "الغردقة"
+    },
+    {
+     "kind": "fact",
+     "label": "الساحل",
+     "value": "أكثر من ١٠٠٠ كم"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من سبتمبر إلى يونيو للغوص"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "طيران داخلي لمطار الغردقة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "٣ أيام أو أكثر"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٤٦٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "الغردقة",
+     "kind": "موقع",
+     "description": "عاصمة المحافظة وأشهر منتجع في مصر، وفيها مارينا وشواطئ وشعاب قريبة من الشاطئ.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "محمية الجفتون",
+     "kind": "محمية",
+     "description": "جزيرة قريبة من الغردقة، من أفضل أماكن السنوركلينغ في البحر الأحمر.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "الجونة",
+     "kind": "موقع",
+     "description": "منتجع على الساحل شمال الغردقة، مبني على طراز القرية المتوسطية.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "سفاجا والقصير",
+     "kind": "موقع",
+     "description": "مدن على الساحل الجنوبي، والقرب من مرسى علم ومحمية وادي الجمال.",
+     "unesco": false,
+     "sort_order": 4
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "١٩٧٠ م",
+     "description": "الغردقة تبدأ التحول لمنتجع سياحي.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٨٣ م",
+     "description": "إعلان رأس محمد محمية، وبداية سياحة الغوص.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "البحر الأحمر أكبر مقصد للغوص في مصر.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "redsea-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Ad Meskens",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Hurghada beach 01.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Hurghada_beach_01.JPG"
+    },
+    {
+     "filename": "redsea-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Ad Meskens",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Hurghada beach 01.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Hurghada_beach_01.JPG"
+    },
+    {
+     "filename": "redsea-g1.webp",
+     "kind": "gallery",
+     "caption": "سلحفاة في مياه البحر الأحمر",
+     "credit_name": "Jan Beránek",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Turtle in Abu Dabbab, Marsa Alam, Egypt - 05.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Turtle_in_Abu_Dabbab,_Marsa_Alam,_Egypt_-_05.jpg"
+    },
+    {
+     "filename": "redsea-g2.webp",
+     "kind": "gallery",
+     "caption": "مارينا بالغردقة",
+     "credit_name": "Amr F.Nagy",
+     "credit_license": "Public domain",
+     "source_title": "Hurghada Marina 005.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Hurghada_Marina_005.jpg"
+    },
+    {
+     "filename": "redsea-g3.webp",
+     "kind": "gallery",
+     "caption": "شاطئ على البحر الأحمر",
+     "credit_name": "Marc Ryckaert (MJJR)",
+     "credit_license": "CC BY 3.0",
+     "source_title": "Marsa Alam R08.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Marsa_Alam_R08.jpg"
+    }
+   ],
+   "featured_order": 7,
+   "sort_order": 25
+  },
+  {
+   "slug": "newvalley",
+   "name_ar": "الوادي الجديد",
+   "name_en": "New Valley",
+   "tagline": "الواحات والصحراء",
+   "region": "frontier",
+   "capital_ar": "الخارجة",
+   "capital_en": "Kharga",
+   "population": 266926,
+   "population_year": 2023,
+   "area_km2": 440098,
+   "pull_quote": "الوادي الجديد: الخارجة والداخلة والصحراء البيضاء في أقصى الغرب.",
+   "story": [
+    "الوادي الجديد أكبر محافظة في مصر مساحة، وبتغطي ربع مساحة البلاد تقريبًا، وعاصمتها الخارجة.",
+    "المحافظة عبارة عن واحات وسط الصحراء الغربية: الخارجة والداخلة والفرافرة، وفيها الصحراء البيضاء، أشهر منظر طبيعي في مصر.",
+    "المياه الجوفية فيها بتغذّي الزراعة، والمحافظة مشهورة بالبلح والزيتون."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٢٧١ ألف"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٤٤٠٬٠٩٨ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "الخارجة"
+    },
+    {
+     "kind": "fact",
+     "label": "أكبر محافظة",
+     "value": "مساحة في مصر"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من نوفمبر إلى مارس"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "طريق القاهرة - أسيوط - الخارجة"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "٢ إلى ٣ أيام"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٦٥٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "الصحراء البيضاء",
+     "kind": "طبيعة",
+     "description": "محمية طبيعية فيها تشكيلات طباشيرية بيضاء، من أغرب مناظر مصر.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "الخارجة",
+     "kind": "موقع",
+     "description": "عاصمة المحافظة، وفيها معبد هيبس من العصر الفارسي وجبانة البجوات القبطية.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "الداخلة",
+     "kind": "موقع",
+     "description": "واحة كبيرة فيها قرى قديمة طينية وآثار رومانية.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "الفرافرة",
+     "kind": "موقع",
+     "description": "واحة صغيرة في شمال المحافظة، على طريق القاهرة.",
+     "unesco": false,
+     "sort_order": 4
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "العصر الفارسي",
+     "description": "معبد هيبس في الخارجة.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٥٨ م",
+     "description": "إنشاء محافظة الوادي الجديد.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "٢٠٠٢ م",
+     "description": "إعلان الصحراء البيضاء محمية طبيعية.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "newvalley-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Fmaoi7",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "White Desert in Farafra Oasis (1).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:White_Desert_in_Farafra_Oasis_(1).jpg"
+    },
+    {
+     "filename": "newvalley-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Fmaoi7",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "White Desert in Farafra Oasis (1).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:White_Desert_in_Farafra_Oasis_(1).jpg"
+    },
+    {
+     "filename": "newvalley-g1.webp",
+     "kind": "gallery",
+     "caption": "واحة نخيل في الوادي الجديد",
+     "credit_name": "Kharga_Oasis_by_Hanne_Siegmeier.jpg: kairoinfo4u (Hanne Siegmeier) derivative work: Mercurial (talk)",
+     "credit_license": "CC BY 2.0",
+     "source_title": "Kharga Oasis by Hanne Siegmeier cropped.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kharga_Oasis_by_Hanne_Siegmeier_cropped.jpg"
+    },
+    {
+     "filename": "newvalley-g2.webp",
+     "kind": "gallery",
+     "caption": "طريق صحراوي في الوادي الجديد",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "White Desert, Al-Farafra-Al-Bahariya road through the desert, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:White_Desert,_Al-Farafra-Al-Bahariya_road_through_the_desert,_Egypt.jpg"
+    },
+    {
+     "filename": "newvalley-g3.webp",
+     "kind": "gallery",
+     "caption": "الصحراء البيضاء وقت الغروب",
+     "credit_name": "Fmaoi7",
+     "credit_license": "CC BY-SA 4.0",
+     "source_title": "White Desert in Farafra Oasis (2).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:White_Desert_in_Farafra_Oasis_(2).jpg"
+    }
+   ],
+   "featured_order": null,
+   "sort_order": 26
+  },
+  {
+   "slug": "matrouh",
+   "name_ar": "مطروح",
+   "name_en": "Matrouh",
+   "tagline": "ساحل المتوسط الغربي",
+   "region": "frontier",
+   "capital_ar": "مرسى مطروح",
+   "capital_en": "Marsa Matrouh",
+   "population": 547702,
+   "population_year": 2023,
+   "area_km2": 166563,
+   "pull_quote": "مطروح: مرسى مطروح وسيوة وواحة في عمق الصحراء الغربية.",
+   "story": [
+    "مطروح في أقصى غرب مصر على البحر المتوسط، وعاصمتها مرسى مطروح، وبتمتد جنوبًا في الصحراء الغربية لحد سيوة.",
+    "المحافظة مشهورة بشواطئها البيضاء، وفيها سيوة بواحاتها وبحيراتها المالحة ومعبد آمون."
+   ],
+   "facts": [
+    {
+     "kind": "fact",
+     "label": "السكان",
+     "value": "٥٣٩ ألف"
+    },
+    {
+     "kind": "fact",
+     "label": "المساحة",
+     "value": "٢١٢٬١١٢ كم²"
+    },
+    {
+     "kind": "fact",
+     "label": "العاصمة",
+     "value": "مرسى مطروح"
+    },
+    {
+     "kind": "fact",
+     "label": "الواحة",
+     "value": "سيوة"
+    },
+    {
+     "kind": "practical",
+     "label": "أفضل وقت",
+     "value": "من يونيو إلى سبتمبر للبحر"
+    },
+    {
+     "kind": "practical",
+     "label": "التنقل",
+     "value": "طريق الإسكندرية - مطروح"
+    },
+    {
+     "kind": "practical",
+     "label": "مدة مقترحة",
+     "value": "يومين"
+    },
+    {
+     "kind": "practical",
+     "label": "المسافة من القاهرة",
+     "value": "٥٢٠ كم"
+    }
+   ],
+   "sites": [
+    {
+     "name_ar": "مرسى مطروح",
+     "kind": "موقع",
+     "description": "عاصمة المحافظة، وفيها شواطئ زي عجيبة والغرام والروميل.",
+     "unesco": false,
+     "sort_order": 1
+    },
+    {
+     "name_ar": "شاطئ عجيبة",
+     "kind": "ساحل",
+     "description": "تشكيلات صخرية بيضاء على البحر، من أجمل شواطئ مصر.",
+     "unesco": false,
+     "sort_order": 2
+    },
+    {
+     "name_ar": "سيوة",
+     "kind": "موقع",
+     "description": "واحة في عمق الصحراء، فيها معبد آمون وجبل الموتى وبحيرات ملحية.",
+     "unesco": false,
+     "sort_order": 3
+    },
+    {
+     "name_ar": "شالي",
+     "kind": "موقع",
+     "description": "بلدة قديمة في سيوة مبنية بالملح والطين، فوق تل.",
+     "unesco": false,
+     "sort_order": 4
+    },
+    {
+     "name_ar": "روميل",
+     "kind": "موقع",
+     "description": "منتجع وشاطئ قريب من مرسى مطروح، على اسم الجنرال روميل.",
+     "unesco": false,
+     "sort_order": 5
+    }
+   ],
+   "timeline": [
+    {
+     "year_label": "العصر الروماني",
+     "description": "مرسى مطروح ميناء على طريق الساحل الغربي.",
+     "sort_order": 1
+    },
+    {
+     "year_label": "١٩٤٢ م",
+     "description": "معارك العلمين على أرض المحافظة.",
+     "sort_order": 2
+    },
+    {
+     "year_label": "اليوم",
+     "description": "سيوة ومرسى مطروح من أهم مقاصد السياحة في مصر.",
+     "sort_order": 3
+    }
+   ],
+   "photos": [
+    {
+     "filename": "matrouh-hero.webp",
+     "kind": "hero",
+     "caption": "",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Siwa Oasis, Sahara Desert, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis,_Sahara_Desert,_Egypt.jpg"
+    },
+    {
+     "filename": "matrouh-card.webp",
+     "kind": "card",
+     "caption": "",
+     "credit_name": "Vyacheslav Argenberg",
+     "credit_license": "CC BY 4.0",
+     "source_title": "Siwa Oasis, Sahara Desert, Egypt.jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis,_Sahara_Desert,_Egypt.jpg"
+    },
+    {
+     "filename": "matrouh-g1.webp",
+     "kind": "gallery",
+     "caption": "صخور شاطئ عجيبة",
+     "credit_name": "Mujaddara",
+     "credit_license": "CC BY-SA 3.0",
+     "source_title": "Marsa Matruh, Qism Moursy Matrouh, Matrouh Governorate, Egypt - panoramio (7).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Marsa_Matruh,_Qism_Moursy_Matrouh,_Matrouh_Governorate,_Egypt_-_panoramio_(7).jpg"
+    },
+    {
+     "filename": "matrouh-g2.webp",
+     "kind": "gallery",
+     "caption": "شالي بواحة سيوة",
+     "credit_name": "Amr F.Nagy",
+     "credit_license": "Public domain",
+     "source_title": "Shali fortress (79612).jpg",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Shali_fortress_(79612).jpg"
+    },
+    {
+     "filename": "matrouh-g3.webp",
+     "kind": "gallery",
+     "caption": "شاطئ مرسى مطروح",
+     "credit_name": "Kevin Gabbert - User: (WT-shared) Kevin James at wts wikivoyage",
+     "credit_license": "Public domain",
+     "source_title": "Marsa Matrouh Egypt.JPG",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Marsa_Matrouh_Egypt.JPG"
+    }
+   ],
+   "featured_order": 8,
+   "sort_order": 27
+  }
+ ]
+}
